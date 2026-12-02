@@ -1,0 +1,26 @@
+Website changes 2026-12-02
+
+New pages
+  Examples.html   V4.0 project examples, 4 download buttons (files go in the folder examples/)
+  OpTwin.html     OpTwin, new product in development (planned launch: change OPTWIN year in the page text)
+New folder
+  examples/       README.md lists the 4 ZIP names the Examples page links to
+  images/         archopt-technologies-banner.jpg (home page banner)
+
+Changed
+  index.html        company presentation, V4.0 announcement, OpTwin card, company section
+  EnergyFront.html  V4.0 announcement, Downloads section (V3.5 and V4.0)
+  PareVia.html      V4.0 announcement, Downloads section (V3.5 and V4.0)
+  site.css, site.js release date switch (data-release="2026-12-15"), new styles
+  all pages         menu (Examples, OpTwin, Pricing), footer with the legal name, OpTwin in the contact form
+  sitemap.xml, 404.html
+
+V4.0 installers expected on GitHub before 15 December
+  energyfront-releases, tag v4.0, file EnergyFront.V4.0.0.Setup.exe
+  archopt-releases,     tag V4.0, file PareVia_v4.0_Setup.exe
+On 15 December (Dubai time) the V4.0 buttons switch on by themselves.
+
+Added after approval (What's New)
+  EnergyFront.html  section "What's new in 4.0" (#whats-new) with images/energyfront-4.0-coupled-model.jpg
+  PareVia.html      section "What's new in 4.0" (#whats-new) with images/parevia-4.0-coupled-optimization.jpg
+  site.css          styles of the What's New sections

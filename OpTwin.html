@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpTwin | Operational Digital Twin for Buildings | ArchOpt Technologies</title>
+<meta name="description" content="OpTwin is an operational digital twin for buildings in development at ArchOpt Technologies: calibrated tracking, drift detection, fault diagnosis and optimal operation.">
+<meta name="author" content="Archopt Technologies Inc.">
+<meta property="og:title" content="OpTwin | Operational Digital Twin for Buildings | ArchOpt Technologies">
+<meta property="og:description" content="OpTwin is an operational digital twin for buildings in development at ArchOpt Technologies: calibrated tracking, drift detection, fault diagnosis and optimal operation.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ArchOpt Technologies">
+<meta property="og:url" content="https://www.archoptech.com/OpTwin">
+<link rel="canonical" href="https://www.archoptech.com/OpTwin">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body data-page="optwin">
+
+
+<!-- CONTACT MODAL -->
+<div class="contact-overlay" id="contactOverlay">
+  <div class="contact-modal">
+    <button class="contact-close" onclick="closeContact()">✕</button>
+    <div id="contactForm">
+      <span class="badge">GET IN TOUCH</span>
+      <h2 style="margin-top:.8rem">Talk to us about a license</h2>
+      <p class="lead">Questions before purchasing, bulk or enterprise licensing, or support - we reply within 24 hours.</p>
+      <div class="form-two">
+        <div class="form-row"><label>Name</label><input type="text" id="f-name" placeholder="Your name"></div>
+        <div class="form-row"><label>Email</label><input type="email" id="f-email" placeholder="you@email.com"></div>
+      </div>
+      <div class="form-row">
+        <label>Regarding</label>
+        <select id="f-type">
+          <option value="">Select…</option>
+          <option>EnergyFront</option>
+          <option>PareVia license</option>
+          <option>EPCalibration license</option>
+          <option>OpTwin early access</option>
+          <option>Enterprise / multi-seat</option>
+          <option>Technical question before purchase</option>
+          <option>Support</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-row"><label>Organisation</label><input type="text" id="f-org" placeholder="Company or university"></div>
+      <div class="form-row"><label>Message</label><textarea id="f-msg" placeholder="What do you need?"></textarea></div>
+      <button class="btn btn-primary form-submit" onclick="submitForm()">Send message →</button>
+    </div>
+    <div class="form-success" id="formSuccess">
+      <h3>Message received 🎉</h3>
+      <p>We'll get back to you within 24 hours.</p>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a class="brand" href="./">
+    <span class="brand-name"><span class="wm-chip"><span class="wm"><span class="wm-a">Arch</span><span class="wm-b">Opt</span></span><span class="t">Technologies</span></span><span class="sub">Building performance software</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="./">Overview</a></li>
+    <li><a href="EnergyFront">EnergyFront</a></li>
+    <li><a href="EPCalibration">EPCalibration</a></li>
+    <li><a href="PareVia">PareVia</a></li>
+    <li><a href="Examples">Examples</a></li>
+    <li><a href="OpTwin" class="active" aria-current="page">OpTwin<span class="soon-tag ot-soon">Soon</span></a></li>
+    <li><a href="Pricing">Pricing</a></li>
+  </ul>
+  <button class="nav-cta" onclick="openContact()">Contact</button>
+</nav>
+
+<div class="page" id="page-optwin">
+  <section class="tool-banner" style="border-top:none">
+    <div>
+      <span class="badge ot"><span class="dot"></span>NEW PRODUCT · IN DEVELOPMENT</span>
+      <h1 style="font-size:clamp(2.1rem,3.6vw,2.9rem);margin:1.1rem 0 1.1rem;line-height:1.12">OpTwin: the operational digital twin of your building.</h1>
+      <p class="lead">OpTwin keeps a calibrated simulation model of a building running next to its meters. It tracks the twin against measured data, warns when the building drifts, finds the most likely cause of a fault, and recommends the operation that saves energy and cost without losing comfort.</p>
+      <div class="ot-date"><small>Planned launch</small><b>2027</b></div>
+      <div class="tool-btns">
+        <button class="btn btn-ot" onclick="openContact()">Join the early-access list →</button>
+        <a class="btn btn-line" href="EPCalibration">From calibration to operation: EPCalibration</a>
+      </div>
+    </div>
+    <div class="spec-fig">
+      <svg viewBox="0 0 560 300" role="img" aria-label="Measured energy and the twin, with the calibration window" style="display:block;width:100%;background:#0f1f2e">
+        <text x="28" y="36" font-family="Sora,Inter,sans-serif" font-size="20" font-weight="700" fill="#fff">Op<tspan fill="#5eead4">Twin</tspan></text>
+        <text x="28" y="56" font-family="Inter,sans-serif" font-size="11" fill="#9fb3c4">Daily electricity, measured and twin (demo building)</text>
+        <rect x="330" y="72" width="200" height="180" fill="#5eead4" opacity=".08"/>
+        <text x="430" y="88" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#5eead4">calibration window</text>
+        <polyline fill="none" stroke="#9fb3c4" stroke-width="2" points="28,214 60,210 92,204 124,196 156,170 188,150 220,128 252,122 284,132 316,150 348,170 380,190 412,206 444,214 476,220 508,224 532,226"/>
+        <polyline fill="none" stroke="#5eead4" stroke-width="2.5" stroke-dasharray="6 4" points="28,204 60,199 92,193 124,184 156,156 188,135 220,112 252,107 284,118 316,152 348,171 380,191 412,205 444,213 476,219 508,223 532,225"/>
+        <line x1="28" y1="252" x2="532" y2="252" stroke="#2c4257"/>
+        <circle cx="40" cy="274" r="4" fill="#9fb3c4"/><text x="50" y="278" font-family="Inter,sans-serif" font-size="11" fill="#c8d6e2">measured</text>
+        <circle cx="130" cy="274" r="4" fill="#5eead4"/><text x="140" y="278" font-family="Inter,sans-serif" font-size="11" fill="#c8d6e2">twin</text>
+        <text x="532" y="278" text-anchor="end" font-family="Inter,sans-serif" font-size="10" fill="#7f95a8">Illustration</text>
+      </svg>
+      <div class="spec-fig-meta">
+        <div class="spec-stat"><div class="spec-stat-label">Fit criteria</div><div class="spec-stat-val" style="color:var(--optwin-d)">ASHRAE Guideline 14</div></div>
+        <div class="spec-stat"><div class="spec-stat-label">Drift detection</div><div class="spec-stat-val" style="color:var(--optwin-d)">CUSUM tracking</div></div>
+        <div class="spec-stat"><div class="spec-stat-label">Fault diagnosis</div><div class="spec-stat-val" style="color:var(--optwin-d)">Ranked causes</div></div>
+        <div class="spec-stat"><div class="spec-stat-label">Operation</div><div class="spec-stat-val" style="color:var(--optwin-d)">Pareto: cost vs comfort</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap tight tool-section">
+    <span class="badge ot">HOW IT WORKS</span>
+    <h2 style="margin-top:.9rem">Four jobs, one twin</h2>
+    <div class="ot-loop">
+      <div class="ot-step"><div class="k">1 · Calibrate</div><h4>A twin that matches the meters</h4><p>Hourly meter data is checked and cleaned (duplicates, negative values, outliers, gaps). The model is calibrated on a chosen window and its fit reported as CV(RMSE) and NMBE. Every adopted model version is kept.</p></div>
+      <div class="ot-step"><div class="k">2 · Track</div><h4>Know when the building drifts</h4><p>Each month is checked against the ASHRAE Guideline 14 criteria, and a CUSUM of the residuals flags a lasting change in how the building performs, not just one bad day.</p></div>
+      <div class="ot-step"><div class="k">3 · Diagnose</div><h4>Find the most likely cause</h4><p>The change in the residuals is matched to the signatures of candidate causes, such as a lower cooling COP or equipment left on out of hours. Hypotheses are ranked and the best are confirmed by simulation.</p></div>
+      <div class="ot-step"><div class="k">4 · Operate</div><h4>Recommend better operation</h4><p>Setpoints, setbacks, HVAC start and stop times and out-of-hours loads are optimized for energy cost (tariff and demand charge) and comfort. Once applied, tracking and M&amp;V verify the savings.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap tight tool-section">
+    <span class="badge ot">FROM THE DEMO</span>
+    <h2 style="margin-top:.9rem">What OpTwin reported on a demo office building</h2>
+    <p class="lead" style="color:var(--ink2);max-width:760px;margin-top:.8rem">Results of OpTwin 1.0 on a virtual office building used for testing, with one year of hourly electricity data. They show what the reports contain; they are not results of a real project.</p>
+    <div class="ot-demo">
+      <div><div class="n">&minus;27.1 %</div><div class="l">energy with the recommended operation (two weeks in August)</div></div>
+      <div><div class="n">&minus;18.4 %</div><div class="l">energy cost, with the same comfort (0.0 Kh discomfort)</div></div>
+      <div><div class="n">2.6 %</div><div class="l">CV(RMSE) of the twin on its calibration window (NMBE &minus;0.3 %)</div></div>
+      <div><div class="n">93 %</div><div class="l">of the residual explained by the diagnosed cause</div></div>
+    </div>
+    <table class="ot-table">
+      <tr><th>Control variable</th><th class="num">Current</th><th class="num">Recommended</th></tr>
+      <tr><td>Cooling setpoint (°C)</td><td class="num">21.3</td><td class="num">24.5</td></tr>
+      <tr><td>Cooling setback out of hours (K)</td><td class="num">4</td><td class="num">7</td></tr>
+      <tr><td>HVAC stop (hour)</td><td class="num">18</td><td class="num">19</td></tr>
+      <tr><td>Equipment left on out of hours (fraction)</td><td class="num">0.39</td><td class="num">0.05</td></tr>
+    </table>
+    <p class="ver-note" style="max-width:760px">Fault diagnosis on the same demo: from September the twin found a cooling COP about 26 % lower than calibrated together with more equipment left on out of hours, the pair ranked first among the hypotheses.</p>
+  </section>
+
+  <section class="wrap tight tool-section">
+    <span class="badge ot">THE SUITE</span>
+    <h2 style="margin-top:.9rem">The next step after design</h2>
+    <p class="lead" style="color:var(--ink2);max-width:760px;margin-top:.8rem"><a href="EnergyFront" style="color:var(--primary-d);font-weight:600">EnergyFront</a> builds the model, <a href="PareVia" style="color:var(--primary-d);font-weight:600">PareVia</a> optimizes the design and <a href="EPCalibration" style="color:var(--primary-d);font-weight:600">EPCalibration</a> calibrates the model to measured data. OpTwin keeps that calibrated model working for the building once it is in operation.</p>
+  </section>
+
+  <div class="site-cta">
+    <h2>Be among the first to use OpTwin</h2>
+    <p>Building owners, facility managers and energy consultants can join the early-access list and pilot projects.</p>
+    <div class="cta-btns"><button class="btn btn-white" onclick="openContact()">Join early access →</button></div>
+  </div>
+  <footer>
+    <a class="footer-brand" href="./"><span class="wm"><span class="wm-a">Arch</span><span class="wm-b">Opt</span></span> Technologies</a>
+    <span class="footer-copy">© 2026 Archopt Technologies Inc. All rights reserved.</span>
+    <div class="footer-legal">
+      <button onclick="go('Terms')">Licence Agreement</button>
+      <button onclick="go('Privacy')">Privacy Policy</button>
+      <button onclick="go('Refund')">Refund Policy</button>
+      <button onclick="go('Licenses')">Third-party licences</button>
+      <button onclick="openContact()">Contact</button>
+    </div>
+    <p class="footer-tm">EnergyPlus™ is a trademark of the U.S. Department of Energy. EnergyFront, EPCalibration and PareVia are independent products of Archopt Technologies Inc. (ArchOpt Technologies) and are not affiliated with, sponsored by, or endorsed by the U.S. Department of Energy.</p>
+  </footer>
+</div>
+
+<script src="site.js"></script>
+</body>
+</html>

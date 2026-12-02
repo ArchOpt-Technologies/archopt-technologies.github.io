@@ -110,3 +110,14 @@ initShots('epcal-shots','epcal-cap',4200);
   if(h==='contact'){openContact();return;}
   if(old[h]&&document.body.getAttribute('data-page')==='home')window.location.replace(old[h]);
 })();
+
+/* Release dates: an element with data-release="YYYY-MM-DD" shows its .when-soon content until that day
+   (00:00 Dubai time) and its .when-live content from that day on. The V4.0 download buttons switch by
+   themselves on the release date, so the installers must be uploaded to GitHub before then. */
+(function(){
+  var now=Date.now();
+  document.querySelectorAll('[data-release]').forEach(function(el){
+    var t=Date.parse(el.getAttribute('data-release')+'T00:00:00+04:00');
+    if(!isNaN(t)&&now>=t)el.classList.add('is-released');
+  });
+})();

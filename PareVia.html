@@ -59,6 +59,7 @@
           <option>EnergyFront</option>
           <option>PareVia license</option>
           <option>EPCalibration license</option>
+          <option>OpTwin early access</option>
           <option>Enterprise / multi-seat</option>
           <option>Technical question before purchase</option>
           <option>Support</option>
@@ -86,9 +87,16 @@
     <li><a href="EnergyFront">EnergyFront</a></li>
     <li><a href="EPCalibration">EPCalibration</a></li>
     <li><a href="PareVia" class="active" aria-current="page">PareVia</a></li>
+    <li><a href="Examples">Examples</a></li>
+    <li><a href="OpTwin">OpTwin<span class="soon-tag ot-soon">Soon</span></a></li>
+    <li><a href="Pricing">Pricing</a></li>
   </ul>
   <button class="nav-cta" onclick="openContact()">Contact</button>
 </nav>
+<div class="announce" data-release="2026-12-15">
+  <span class="when-soon"><span class="pill">Coming soon</span> <b>PareVia 4.0</b> and <b>EnergyFront 4.0</b>: coming soon, 15 December. <a href="#whats-new">What's new</a> &middot; <a href="Examples">Project examples &rarr;</a></span>
+  <span class="when-live"><span class="pill">New</span> <b>PareVia 4.0</b> is available. <a href="#downloads">Download it &rarr;</a></span>
+</div>
 
 <div class="page" id="page-archopt">
   <section class="tool-banner tool-section amber">
@@ -98,7 +106,7 @@
       <p class="lead">EnergyPlus simulation, XGBoost surrogate modelling, and NSGA-III multi-objective optimization - Pareto-optimal building designs in hours, not weeks. No coding required.</p>
       <div class="tool-btns">
         <a href="buy.html" class="btn btn-amber" target="_blank" rel="noopener">Buy PareVia →</a>
-        <a href="https://github.com/ArchOpt-Technologies/archopt-releases/releases/download/V3.0/PareVia_v3.5_Setup.exe" class="btn btn-line">⬇ Download installer (free)</a>
+        <a href="#downloads" class="btn btn-line">⬇ Download (choose a version)</a>
       </div>
       <p style="font-size:.82rem;color:var(--ink3);margin-top:.9rem">Windows 10 / 11 installer. By downloading, you agree to the <a href="Terms" style="color:var(--primary-d);font-weight:600">License Terms</a>.</p>
     </div>
@@ -113,7 +121,55 @@
     </div>
   </section>
 
-  <section class="steps tool-section amber">
+  <section class="wrap tight tool-section amber" id="downloads">
+    <span class="badge amber">DOWNLOADS</span>
+    <h2 style="margin-top:.9rem">Choose the version you need</h2>
+    <p class="lead" style="color:var(--ink2);max-width:720px;margin-top:.8rem">The installers are free to download and need a license key to run. V3.5 optimizes a tagged EnergyPlus IDF; V4.0 adds the EnergyFront workflow, where every design is a full EnergyFront simulation.</p>
+    <div class="versions">
+      <div class="ver">
+        <div class="ver-head"><h3>PareVia 3.5</h3><span class="ver-tag cur">Current version</span></div>
+        <p>EnergyPlus simulation, XGBoost surrogate and NSGA-III optimization of a tagged IDF, with embodied carbon and cost.</p>
+        <ul>
+          <li><span>Workflow</span><span>EnergyPlus IDF</span></li>
+          <li><span>Installer</span><span>PareVia_v3.5_Setup.exe</span></li>
+          <li><span>Status</span><span>Available now</span></li>
+        </ul>
+        <a href="https://github.com/ArchOpt-Technologies/archopt-releases/releases/download/V3.0/PareVia_v3.5_Setup.exe" class="btn btn-amber">⬇ Download V3.5</a>
+      </div>
+      <div class="ver next" data-release="2026-12-15">
+        <div class="ver-head"><h3>PareVia 4.0</h3><span class="ver-tag new"><span class="when-soon">Coming soon: 15 December</span><span class="when-live">New version</span></span></div>
+        <p>Optimizes the coupled EnergyFront model: energy, PV and BIPV, daylight, comfort, Estidama, LEED v5, WELL v2 and BREEAM metrics as objectives or constraints.</p>
+        <ul>
+          <li><span>Workflow</span><span>EnergyFront project or IDF</span></li>
+          <li><span>Installer</span><span>PareVia_v4.0_Setup.exe</span></li>
+          <li><span>Status</span><span><span class="when-soon">Release 15 December 2026</span><span class="when-live">Available now</span></span></li>
+        </ul>
+        <span class="when-soon"><span class="btn btn-off">Available 15 December</span></span>
+        <span class="when-live"><a href="https://github.com/ArchOpt-Technologies/archopt-releases/releases/download/V4.0/PareVia_v4.0_Setup.exe" class="btn btn-amber">⬇ Download V4.0</a></span>
+        <p class="ver-note">The EnergyFront workflow needs EnergyFront 4.0 and EnergyPlus 26.2. <a href="Examples" style="color:var(--archopt-d);font-weight:600">Project examples for V4.0</a></p>
+      </div>
+    </div>
+    <p class="ver-note">Windows 10 / 11 installers. By downloading, you agree to the <a href="Terms" style="color:var(--primary-d);font-weight:600">License Terms</a>.</p>
+  </section>
+
+  <section class="wrap tight tool-section amber" id="whats-new">
+    <span class="badge amber"><span class="dot"></span>WHAT'S NEW IN 4.0</span>
+    <h2 style="margin-top:.9rem">PareVia 4.0: optimizing the coupled model</h2>
+    <p class="lead" style="color:var(--ink2);max-width:780px;margin-top:.8rem">Every design PareVia 4.0 evaluates is a full EnergyFront simulation, so the trade-offs it finds include the coupling between PV, daylight and building heat transfer: one variable, many effects, all in the same run.</p>
+    <div class="wn">
+      <ul class="wn-list">
+        <li><b>EnergyFront workflow, the new default</b>Every design is built and simulated by EnergyFront, in parallel, so PV shading of the roof, BIPV heat removal from the facade and the solar and daylight effects of PV glazing are part of every result.</li>
+        <li><b>Any EnergyFront input as a variable</b>PV window coverage, rooftop PV tilt and share, BIPV facades, window-to-wall ratio per facade, glazing, insulation and HVAC, with the new Model Editor for IDF and EnergyFront inputs.</li>
+        <li><b>New objectives and constraints</b>Renewables and self-consumption, daylight, thermal comfort (static, ASHRAE 55 and EN 16798-1 adaptive), Estidama, LEED v5, WELL v2, BREEAM, embodied carbon and cost, and your own Python scripts.</li>
+        <li><b>A Pareto front of real designs only</b>The XGBoost surrogate is retrained with validated simulations, and the final front is built from real coupled simulations.</li>
+        <li><b>Verify the best designs</b>Run the leading designs again with annual daylight and full rating assessments before you choose.</li>
+        <li><b>Back to EnergyFront in one click</b>Every design is saved as an EnergyFront project that you can open and keep designing.</li>
+      </ul>
+      <figure class="wn-fig"><img src="images/parevia-4.0-coupled-optimization.jpg" alt="PareVia 4.0 optimizing the coupled model: design variables, EnergyFront simulation, objectives, XGBoost surrogate, NSGA-III and validation" width="1920" height="1080" loading="lazy"><figcaption>The PareVia 4.0 loop: each validated design is a real coupled EnergyFront simulation.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="steps tool-section amber" style="padding-top:4.5rem">
     <span class="badge amber">WORKFLOW</span>
     <h2 style="margin-top:.9rem">Four steps from IDF to optimal design</h2>
     <div class="steps-grid">
@@ -198,7 +254,7 @@
 
   <footer>
     <a class="footer-brand" href="./"><span class="wm"><span class="wm-a">Arch</span><span class="wm-b">Opt</span></span> Technologies</a>
-    <span class="footer-copy">© 2026 Archopt Technologies Inc.</span>
+    <span class="footer-copy">© 2026 Archopt Technologies Inc. All rights reserved.</span>
     <div class="footer-legal">
       <button onclick="go('Terms')">Licence Agreement</button>
       <button onclick="go('Privacy')">Privacy Policy</button>
@@ -206,7 +262,7 @@
       <button onclick="go('Licenses')">Third-party licences</button>
       <button onclick="openContact()">Contact</button>
     </div>
-    <p class="footer-tm">EnergyPlus™ is a trademark of the U.S. Department of Energy. EnergyFront, EPCalibration and PareVia are independent products of ArchOpt Technologies and are not affiliated with, sponsored by, or endorsed by the U.S. Department of Energy.</p>
+    <p class="footer-tm">EnergyPlus™ is a trademark of the U.S. Department of Energy. EnergyFront, EPCalibration and PareVia are independent products of Archopt Technologies Inc. (ArchOpt Technologies) and are not affiliated with, sponsored by, or endorsed by the U.S. Department of Energy.</p>
   </footer>
 </div>
 

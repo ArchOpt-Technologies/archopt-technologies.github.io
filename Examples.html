@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Examples | PareVia 4.0 and EnergyFront 4.0 | ArchOpt Technologies</title>
+<meta name="description" content="Download worked project examples for PareVia 4.0 and EnergyFront 4.0: renewables and envelope, daylight and comfort, embodied carbon and cost, and script objectives.">
+<meta name="author" content="Archopt Technologies Inc.">
+<meta property="og:title" content="Project Examples | PareVia 4.0 and EnergyFront 4.0 | ArchOpt Technologies">
+<meta property="og:description" content="Download worked project examples for PareVia 4.0 and EnergyFront 4.0: renewables and envelope, daylight and comfort, embodied carbon and cost, and script objectives.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ArchOpt Technologies">
+<meta property="og:url" content="https://www.archoptech.com/Examples">
+<link rel="canonical" href="https://www.archoptech.com/Examples">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body data-page="examples">
+
+
+<!-- CONTACT MODAL -->
+<div class="contact-overlay" id="contactOverlay">
+  <div class="contact-modal">
+    <button class="contact-close" onclick="closeContact()">✕</button>
+    <div id="contactForm">
+      <span class="badge">GET IN TOUCH</span>
+      <h2 style="margin-top:.8rem">Talk to us about a license</h2>
+      <p class="lead">Questions before purchasing, bulk or enterprise licensing, or support - we reply within 24 hours.</p>
+      <div class="form-two">
+        <div class="form-row"><label>Name</label><input type="text" id="f-name" placeholder="Your name"></div>
+        <div class="form-row"><label>Email</label><input type="email" id="f-email" placeholder="you@email.com"></div>
+      </div>
+      <div class="form-row">
+        <label>Regarding</label>
+        <select id="f-type">
+          <option value="">Select…</option>
+          <option>EnergyFront</option>
+          <option>PareVia license</option>
+          <option>EPCalibration license</option>
+          <option>OpTwin early access</option>
+          <option>Enterprise / multi-seat</option>
+          <option>Technical question before purchase</option>
+          <option>Support</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-row"><label>Organisation</label><input type="text" id="f-org" placeholder="Company or university"></div>
+      <div class="form-row"><label>Message</label><textarea id="f-msg" placeholder="What do you need?"></textarea></div>
+      <button class="btn btn-primary form-submit" onclick="submitForm()">Send message →</button>
+    </div>
+    <div class="form-success" id="formSuccess">
+      <h3>Message received 🎉</h3>
+      <p>We'll get back to you within 24 hours.</p>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a class="brand" href="./">
+    <span class="brand-name"><span class="wm-chip"><span class="wm"><span class="wm-a">Arch</span><span class="wm-b">Opt</span></span><span class="t">Technologies</span></span><span class="sub">Building performance software</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="./">Overview</a></li>
+    <li><a href="EnergyFront">EnergyFront</a></li>
+    <li><a href="EPCalibration">EPCalibration</a></li>
+    <li><a href="PareVia">PareVia</a></li>
+    <li><a href="Examples" class="active" aria-current="page">Examples</a></li>
+    <li><a href="OpTwin">OpTwin<span class="soon-tag ot-soon">Soon</span></a></li>
+    <li><a href="Pricing">Pricing</a></li>
+  </ul>
+  <button class="nav-cta" onclick="openContact()">Contact</button>
+</nav>
+
+<div class="page" id="page-examples">
+  <div class="announce" data-release="2026-12-15">
+    <span class="when-soon"><span class="pill">Coming soon</span> These examples run in <b>EnergyFront 4.0</b> and <b>PareVia 4.0</b>: coming soon, 15 December.</span>
+    <span class="when-live"><span class="pill">New</span> EnergyFront 4.0 and PareVia 4.0 are available. <a href="PareVia#downloads">Download &rarr;</a></span>
+  </div>
+  <section class="wrap tight">
+    <span class="badge"><span class="dot"></span>PROJECT EXAMPLES · VERSION 4.0</span>
+    <h1 style="font-size:clamp(2rem,3.4vw,2.7rem);margin:1.1rem 0 1rem;line-height:1.15;max-width:820px">Worked projects for PareVia 4.0 and EnergyFront 4.0</h1>
+    <p class="lead" style="color:var(--ink2);max-width:760px">Four ready-to-run projects that show the EnergyFront workflow of PareVia 4.0: every design PareVia evaluates is a full EnergyFront simulation, so renewables, daylight, comfort, embodied carbon and your own objectives are optimized on the same coupled model. Download a project, open it and run it, or use it as the starting point of your own study.</p>
+    <div class="ex-grid">
+      <div class="ex-card">
+        <div class="ex-num">Example 1</div>
+        <h3>Renewables and envelope</h3>
+        <p>Rooftop PV share and tilt, BIPV facades, PV window coverage and the envelope are varied together. Because every design is one coupled EnergyFront simulation, the shading of the roof by the PV rows and the lower solar gain of PV glazing are part of each result.</p>
+        <div class="ex-chips"><span>Rooftop PV</span><span>BIPV</span><span>PV windows</span><span>Insulation and glazing</span><span>Site energy</span><span>PV self-consumption</span></div>
+        <a class="btn btn-front" href="examples/PareVia_EnergyFront_Example1_Renewables_Envelope.zip" download>⬇ Download example 1 (ZIP)</a>
+        <div class="ex-meta">PareVia_EnergyFront_Example1_Renewables_Envelope.zip · 2.8 MB</div>
+      </div>
+      <div class="ex-card">
+        <div class="ex-num">Example 2</div>
+        <h3>Daylight, comfort and cooling</h3>
+        <p>Window-to-wall ratios, glazing and external shading are traded against cooling energy, daylight (Radiance sDA and ASE) and overheating hours, so the front shows how much daylight each kWh of cooling buys.</p>
+        <div class="ex-chips"><span>Window-to-wall ratio</span><span>Shading</span><span>sDA / ASE</span><span>Overheating hours</span><span>Cooling energy</span></div>
+        <a class="btn btn-front" href="examples/PareVia_EnergyFront_Example2_Daylight_Comfort_Cooling.zip" download>⬇ Download example 2 (ZIP)</a>
+        <div class="ex-meta">PareVia_EnergyFront_Example2_Daylight_Comfort_Cooling.zip · 1.4 MB</div>
+      </div>
+      <div class="ex-card">
+        <div class="ex-num">Example 3</div>
+        <h3>Embodied carbon and cost</h3>
+        <p>Operational energy against embodied carbon and material cost. The window and wall areas of the take-off follow the window-to-wall ratios of each EnergyFront design.</p>
+        <div class="ex-chips"><span>Materials and thickness</span><span>Window-to-wall ratio</span><span>Embodied carbon</span><span>Material cost</span><span>Energy use</span></div>
+        <a class="btn btn-front" href="examples/PareVia_EnergyFront_Example3_Embodied_Carbon_Cost.zip" download>⬇ Download example 3 (ZIP)</a>
+        <div class="ex-meta">PareVia_EnergyFront_Example3_Embodied_Carbon_Cost.zip · 5.7 MB</div>
+      </div>
+      <div class="ex-card">
+        <div class="ex-num">Example 4</div>
+        <h3>Your own objectives with scripts</h3>
+        <p>Objectives written as Python scripts and combined objectives, next to the built-in metrics. Each simulation adds a row to script_objectives.csv, so every value a script returns can be checked.</p>
+        <div class="ex-chips"><span>Python script objectives</span><span>Combined objectives</span><span>script_objectives.csv</span><span>Custom metrics</span></div>
+        <a class="btn btn-front" href="examples/PareVia_EnergyFront_Example4_Script_Objectives.zip" download>⬇ Download example 4 (ZIP)</a>
+        <div class="ex-meta">PareVia_EnergyFront_Example4_Script_Objectives.zip · 4.3 MB</div>
+      </div>
+    </div>
+    <div class="howto">
+      <h3>How to run an example</h3>
+      <ol>
+        <li>Install EnergyFront 4.0, PareVia 4.0 and EnergyPlus 26.2 (V4.0 releases on 15 December).</li>
+        <li>Unzip the example into its own folder and keep the files together.</li>
+        <li>In PareVia, open the project of the example. The EnergyFront project and the weather file next to it are found automatically.</li>
+        <li>Check the licence on the Setup page, review the variables and objectives, then start the optimization. Open any design of the Pareto front in EnergyFront to keep designing.</li>
+      </ol>
+    </div>
+  </section>
+  <div class="site-cta">
+    <h2>Want an example for your building type?</h2>
+    <p>Tell us the problem you are solving and we will point you to the closest example, or build one with you.</p>
+    <div class="cta-btns">
+      <button class="btn btn-white" onclick="openContact()">Contact us →</button>
+      <a class="btn btn-ghost-dark" href="PareVia#downloads">PareVia downloads</a>
+      <a class="btn btn-ghost-dark" href="EnergyFront#downloads">EnergyFront downloads</a>
+    </div>
+  </div>
+  <footer>
+    <a class="footer-brand" href="./"><span class="wm"><span class="wm-a">Arch</span><span class="wm-b">Opt</span></span> Technologies</a>
+    <span class="footer-copy">© 2026 Archopt Technologies Inc. All rights reserved.</span>
+    <div class="footer-legal">
+      <button onclick="go('Terms')">Licence Agreement</button>
+      <button onclick="go('Privacy')">Privacy Policy</button>
+      <button onclick="go('Refund')">Refund Policy</button>
+      <button onclick="go('Licenses')">Third-party licences</button>
+      <button onclick="openContact()">Contact</button>
+    </div>
+    <p class="footer-tm">EnergyPlus™ is a trademark of the U.S. Department of Energy. EnergyFront, EPCalibration and PareVia are independent products of Archopt Technologies Inc. (ArchOpt Technologies) and are not affiliated with, sponsored by, or endorsed by the U.S. Department of Energy.</p>
+  </footer>
+</div>
+
+<script src="site.js"></script>
+</body>
+</html>

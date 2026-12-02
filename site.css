@@ -273,3 +273,112 @@ a.suite-card{text-decoration:none;color:inherit}
 @media(max-width:700px){.pricing-table{display:block;overflow-x:auto}.pricing-table th,.pricing-table td{padding:10px 12px;font-size:.9rem}}
 
 .footer-tm{flex-basis:100%;font-size:.76rem;line-height:1.55;color:rgba(255,255,255,.34);margin-top:.35rem}
+
+/* ===== V4.0 release, examples, OpTwin, company (added 2026-12) ===== */
+:root{--optwin:#0f766e;--optwin-d:#0b5953;--optwin-light:#e2f4f1}
+
+/* release gate: [data-release] gets .is-released from site.js on the release date */
+[data-release] .when-live{display:none}
+[data-release].is-released .when-live{display:inline}
+[data-release].is-released .when-soon{display:none}
+
+/* announcement bar under the menu */
+.announce{display:flex;align-items:center;justify-content:center;gap:.9rem;flex-wrap:wrap;padding:.7rem 1.25rem;background:var(--ink-panel);color:#fff;font-size:.92rem;text-align:center}
+.announce b{color:#fff}
+.announce .pill{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--front);color:#fff;border-radius:var(--r-pill);padding:3px 10px}
+.announce a{color:#9fc0ff;font-weight:700;text-decoration:none}
+.announce a:hover{text-decoration:underline}
+
+/* version picker */
+.versions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;margin-top:2rem;max-width:980px}
+.ver{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.7rem;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.ver.next{border:1.5px solid var(--ink-panel)}
+.ver-head{display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin-bottom:.4rem}
+.ver-head h3{font-size:1.35rem}
+.ver-tag{font-size:.68rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;border-radius:var(--r-pill);padding:4px 10px;white-space:nowrap}
+.ver-tag.cur{background:var(--epcal-light);color:var(--epcal-d)}
+.ver-tag.new{background:var(--front-light);color:var(--front-d)}
+.ver p{color:var(--ink2);font-size:.94rem;line-height:1.6}
+.ver ul{list-style:none;margin:1rem 0 1.4rem;font-size:.9rem;flex:1}
+.ver li{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;border-bottom:1px solid var(--line)}
+.ver li span:first-child{color:var(--ink3)}
+.ver li span:last-child{font-weight:600;text-align:right}
+.btn-off{background:var(--bg2);color:var(--ink3);border:1.5px dashed var(--line-strong);cursor:default;pointer-events:none}
+.ver-note{font-size:.8rem;color:var(--ink3);margin-top:.8rem;line-height:1.55}
+@media(max-width:760px){.versions{grid-template-columns:1fr}}
+
+/* examples page */
+.ex-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3rem;margin-top:2.2rem}
+.ex-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.8rem;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.ex-num{font-family:'Sora',sans-serif;font-weight:800;font-size:.85rem;color:var(--front-d);margin-bottom:.5rem}
+.ex-card h3{font-size:1.18rem;margin-bottom:.5rem}
+.ex-card p{color:var(--ink2);font-size:.94rem;line-height:1.62;flex:1}
+.ex-chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0 1.3rem}
+.ex-chips span{font-size:.76rem;font-weight:600;background:var(--bg2);color:var(--ink2);border-radius:var(--r-pill);padding:4px 10px}
+.ex-meta{font-size:.8rem;color:var(--ink3);margin-top:.7rem}
+.howto{background:var(--bg2);border-radius:var(--r);padding:1.6rem 1.8rem;margin-top:2.2rem;max-width:980px}
+.howto h3{margin-bottom:.6rem}
+.howto ol{margin-left:1.2rem;color:var(--ink2);line-height:1.75}
+@media(max-width:760px){.ex-grid{grid-template-columns:1fr}}
+
+/* OpTwin page */
+.badge.ot{background:var(--optwin-light);color:var(--optwin-d)}
+.badge.ot .dot{background:var(--optwin)}
+.btn-ot{background:var(--optwin);color:#fff}
+.btn-ot:hover{transform:translateY(-2px);background:var(--optwin-d)}
+.ot-loop{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-top:2.4rem}
+.ot-step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem;box-shadow:var(--shadow);border-top:4px solid var(--optwin)}
+.ot-step .k{font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--optwin-d);margin-bottom:.5rem}
+.ot-step h4{font-size:1.04rem;margin-bottom:.45rem}
+.ot-step p{font-size:.92rem;color:var(--ink2);line-height:1.6}
+.ot-demo{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:2rem;max-width:980px}
+.ot-demo div{background:#fff;padding:1.2rem 1.3rem}
+.ot-demo .n{font-family:'Sora',sans-serif;font-size:1.7rem;font-weight:800;color:var(--optwin-d)}
+.ot-demo .l{font-size:.84rem;color:var(--ink2);line-height:1.45;margin-top:.2rem}
+.ot-table{width:100%;max-width:980px;border-collapse:collapse;margin-top:1.6rem;font-size:.92rem;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ot-table th{background:var(--bg2);text-align:left;padding:10px 14px;font-size:.82rem;color:var(--ink2)}
+.ot-table td{padding:10px 14px;border-top:1px solid var(--line)}
+.ot-table td.num{text-align:right;font-variant-numeric:tabular-nums}
+.ot-date{display:inline-flex;flex-direction:column;background:var(--ink-panel);color:#fff;border-radius:16px;padding:1.2rem 1.6rem;margin-top:1.6rem}
+.ot-date small{color:rgba(255,255,255,.6);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.ot-date b{font-family:'Sora',sans-serif;font-size:1.5rem}
+.suite-card.ot .suite-icon{background:var(--optwin-light)}
+.suite-card.ot .go{color:var(--optwin-d)}
+@media(max-width:900px){.ot-loop,.ot-demo{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.ot-loop,.ot-demo{grid-template-columns:1fr}}
+
+/* company */
+.home-banner{margin:0 3rem;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-lg)}
+.home-banner img{width:100%;display:block}
+.company{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:start}
+.company p{color:var(--ink2);line-height:1.75;margin-top:.8rem}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:.4rem 1.4rem}
+.facts div{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line);font-size:.93rem}
+.facts div:last-child{border-bottom:none}
+.facts span:first-child{color:var(--ink3)}
+.facts span:last-child{font-weight:600;text-align:right}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:2.2rem}
+.value{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.5rem;box-shadow:var(--shadow)}
+.value h4{margin-bottom:.4rem}
+.value p{font-size:.93rem;color:var(--ink2);line-height:1.6}
+@media(max-width:900px){.home-banner{margin:0 1.25rem}.company,.values{grid-template-columns:1fr}}
+.ver li span:last-child,.ex-meta{overflow-wrap:anywhere;min-width:0}
+.ex-card,.ver{min-width:0}
+@media(max-width:560px){.announce{font-size:.84rem}.ex-card,.ver{padding:1.3rem}}
+.ot-table th.num{text-align:right}
+
+/* What's new in 4.0 */
+.wn{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start;margin-top:2rem}
+.wn-list{list-style:none;display:grid;gap:.9rem}
+.wn-list li{background:var(--card);border:1px solid var(--line);border-radius:var(--r-sm);padding:1rem 1.2rem;box-shadow:var(--shadow);color:var(--ink2);font-size:.95rem;line-height:1.6}
+.wn-list li b{color:var(--ink);display:block;margin-bottom:.2rem;font-family:'Sora',sans-serif;font-size:1rem}
+.wn-fig{position:sticky;top:90px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-lg)}
+.wn-fig img{width:100%;display:block}
+.wn-fig figcaption{background:#fff;padding:.7rem 1rem;font-size:.82rem;color:var(--ink3)}
+@media(max-width:900px){.wn{grid-template-columns:1fr}.wn-fig{position:static}}
+.wn{display:block}
+.wn-list{grid-template-columns:repeat(3,minmax(0,1fr))}
+.wn-fig{position:static;margin-top:1.8rem;max-width:1180px}
+.wn-fig img{height:auto}
+@media(max-width:1000px){.wn-list{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.wn-list{grid-template-columns:1fr}}

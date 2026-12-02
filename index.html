@@ -6,7 +6,7 @@
 <title>ArchOpt Technologies | Building Performance and Optimization Software for EnergyPlus</title>
 <meta name="description" content="ArchOpt Technologies develops building performance software for EnergyPlus simulation, building energy calibration, multi-objective design optimization, and sustainability analysis."> 
 <meta name="keywords" content="ArchOpt Technologies, EnergyFront, EnergyFront software, EnergyPlus IDF generator, PareVia, PareVia software, ARCHOPT (former name of PareVia), EPCalibration, building performance software, building energy optimization, software for EnergyPlus, EnergyPlus calibration, building energy simulation, building performance optimization, building design optimization, multi-objective building optimization, NSGA-III, NSGA-II, XGBoost surrogate model, ASHRAE Guideline 14, building energy calibration, embodied carbon optimization, sustainable building design, building performance, EnergyPlus, building optimization, building performance"> 
-<meta name="author" content="ArchOpt Technologies"> 
+<meta name="author" content="Archopt Technologies Inc."> 
 <meta property="og:title" content="ArchOpt Technologies | Building Performance & Optimization Software"> 
 <meta property="og:description" content="Building performance software for EnergyPlus simulation, calibration, multi-objective optimization, and sustainable building design."> 
 <meta property="og:type" content="website">
@@ -25,7 +25,7 @@
   "@context": "https://schema.org",
   "@type": "WebSite",
   "name": "ArchOpt Technologies",
-  "alternateName": ["ArchOpt", "PareVia", "EnergyFront"],
+  "alternateName": ["ArchOpt", "ArchOpt Technologies", "PareVia", "EnergyFront"],
   "url": "https://www.archoptech.com/"
 }
 </script>
@@ -34,6 +34,8 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "ArchOpt Technologies",
+  "legalName": "Archopt Technologies Inc.",
+  "address": {"@type": "PostalAddress", "addressRegion": "ON", "addressCountry": "CA"},
   "url": "https://www.archoptech.com/",
   "logo": "https://www.archoptech.com/favicon-512.png",
   "email": "support@archoptech.com"
@@ -62,6 +64,7 @@
           <option>EnergyFront</option>
           <option>PareVia license</option>
           <option>EPCalibration license</option>
+          <option>OpTwin early access</option>
           <option>Enterprise / multi-seat</option>
           <option>Technical question before purchase</option>
           <option>Support</option>
@@ -89,59 +92,49 @@
     <li><a href="EnergyFront">EnergyFront</a></li>
     <li><a href="EPCalibration">EPCalibration</a></li>
     <li><a href="PareVia">PareVia</a></li>
+    <li><a href="Examples">Examples</a></li>
+    <li><a href="OpTwin">OpTwin<span class="soon-tag ot-soon">Soon</span></a></li>
+    <li><a href="Pricing">Pricing</a></li>
   </ul>
   <button class="nav-cta" onclick="openContact()">Contact</button>
 </nav>
 
 <div class="page" id="page-home">
-  <section class="hero">
-    <div>
-      <span class="badge"><span class="dot"></span>A growing suite of building-performance tools</span>
-      <h1 class="display">Software that makes buildings <span class="accent">perform</span> and keeps growing.</h1>
-      <p class="lead">
-      ArchOpt Technologies develops building performance software for EnergyPlus
-      simulation, building energy calibration, multi-objective building design
-      optimization, and sustainability analysis. Our tools help architects,
-      engineers, researchers, and building-performance professionals evaluate,
-      calibrate, and optimize building designs.
-      </p>
+  <div class="announce" data-release="2026-12-15">
+    <span class="when-soon"><span class="pill">Coming soon</span> <b>EnergyFront 4.0</b> and <b>PareVia 4.0</b>: coming soon, 15 December. <a href="Examples">See the project examples &rarr;</a></span>
+    <span class="when-live"><span class="pill">New</span> <b>EnergyFront 4.0</b> and <b>PareVia 4.0</b> are available. <a href="EnergyFront#downloads">EnergyFront</a> &middot; <a href="PareVia#downloads">PareVia</a></span>
+  </div>
+  <section class="hero" style="grid-template-columns:1fr;padding-bottom:3rem">
+    <div style="max-width:860px">
+      <span class="badge"><span class="dot"></span>Archopt Technologies Inc. · Building performance software</span>
+      <h1 class="display">From ideas to software that makes buildings <span class="accent">perform</span>.</h1>
+      <p class="lead" style="max-width:760px">ArchOpt Technologies is a software company for building performance. We develop desktop tools for EnergyPlus simulation, model calibration and multi-objective design optimization, used by architects, engineers, consultants and researchers to model, calibrate and optimize buildings with evidence.</p>
       <div class="hero-btns">
-        <button class="btn btn-line" onclick="openContact()">Ask a question first</button>
+        <a class="btn btn-primary" href="#suite">Explore the products</a>
+        <a class="btn btn-line" href="Examples">Version 4.0 examples</a>
+        <button class="btn btn-line" onclick="openContact()">Talk to us</button>
       </div>
       <div class="hero-note">
-        <span class="avatars"><span style="background:var(--archopt)">A</span><span style="background:var(--epcal)">E</span><span style="background:var(--primary)">+</span></span>
-        3 tools available today
-      </div>
-    </div>
-    <div class="hero-fig">
-      <img src="ARCHOPT Technologies.png" alt="ArchOpt Technologies logo">
-      <div class="hero-fig-cap">
-        <span class="wm-chip" style="font-size:.9rem"><span class="wm"><span class="wm-a">Pare</span><span class="wm-b">Via</span></span></span>
-        <span style="font-size:.85rem;color:var(--ink3)">NSGA-III · Pareto front</span>
+        <span class="avatars"><span style="background:var(--front)">E</span><span style="background:var(--epcal)">C</span><span style="background:var(--archopt)">P</span><span style="background:var(--optwin)">O</span></span>
+        3 products available today, OpTwin in development
       </div>
     </div>
   </section>
-  <h2>Building Energy Optimization Software for EnergyPlus</h2>
+  <div class="home-banner"><img src="images/archopt-technologies-banner.jpg" alt="ArchOpt Technologies Inc.: EnergyFront (model, simulate, analyse), EPCalibration (calibrate with confidence) and PareVia (optimize for a better tomorrow)" width="2048" height="768"></div>
 
-  <p class="lead">
-  PareVia is a building design optimization software that uses EnergyPlus,
-  XGBoost surrogate modelling, and NSGA-III multi-objective optimization to
-  identify high-performance building designs based on energy use, embodied
-  carbon, cost, and other performance objectives.
-  </p>
-  <section class="wrap tight">
+  <section class="wrap tight" id="suite">
     <div class="sec-head">
       <div>
         <span class="badge">THE SUITE</span>
-        <h2 style="margin-top:.9rem">Pick the problem you have</h2>
+        <h2 style="margin-top:.9rem">One connected suite, from model to operation</h2>
       </div>
-      <p>Build the model in EnergyFront, calibrate it in EPCalibration, and optimize the design in PareVia. All three tools are available today.</p>
+      <p>Build the model in EnergyFront, calibrate it in EPCalibration and optimize the design in PareVia. OpTwin, in development, will keep the calibrated model working once the building is in use.</p>
     </div>
     <div class="suite-grid">
       <a class="suite-card front" href="EnergyFront">
         <div class="suite-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="EnergyFront" width="100%" height="100%"><rect width="64" height="64" rx="14" fill="#0B1A33"/><rect x="12" y="12" width="8" height="40" fill="#fff"/><rect x="12" y="12" width="20" height="8" fill="#fff"/><rect x="12" y="28" width="16" height="8" fill="#fff"/><rect x="12" y="44" width="20" height="8" fill="#fff"/><rect x="36" y="12" width="8" height="40" fill="#4F8EF7"/><rect x="36" y="12" width="16" height="8" fill="#4F8EF7"/><rect x="36" y="28" width="12" height="8" fill="#4F8EF7"/></svg></div>
-        <h3><span class="wm-chip" style="font-size:1.05rem"><span class="wm"><span class="wm-a">Energy</span><span class="wm-b">Front</span></span></span></h3>
-        <p>Builds a simulation-ready EnergyPlus model from building inputs, runs it, and reports energy, comfort, and overheating. The IDF is ready for PareVia.</p>
+        <h3><span class="wm-chip" style="font-size:1.05rem"><span class="wm"><span class="wm-a">Energy</span><span class="wm-b">Front</span></span></span><span class="soon-tag">4.0 on 15 Dec</span></h3>
+        <p>Builds a simulation-ready EnergyPlus model from building inputs, runs it, and reports energy, comfort, and overheating. Version 4.0 couples PV, BIPV and Radiance daylight in the same simulation.</p>
         <div class="go">Explore EnergyFront →</div>
       </a>
       <a class="suite-card teal" href="EPCalibration">
@@ -152,34 +145,63 @@
       </a>
       <a class="suite-card amber" href="PareVia">
         <div class="suite-icon">🎯</div>
-        <h3><span class="wm-chip" style="font-size:1.05rem"><span class="wm"><span class="wm-a">Pare</span><span class="wm-b">Via</span></span></span></h3>
-        <p>Multi-objective optimization for new building designs, Pareto-optimal trade-offs between energy, embodied carbon, and cost.</p>
+        <h3><span class="wm-chip" style="font-size:1.05rem"><span class="wm"><span class="wm-a">Pare</span><span class="wm-b">Via</span></span></span><span class="soon-tag">4.0 on 15 Dec</span></h3>
+        <p>Multi-objective optimization of building designs: Pareto-optimal trade-offs between energy, renewables, daylight, comfort, embodied carbon and cost.</p>
         <div class="go">Explore PareVia →</div>
       </a>
-      <div class="suite-card future">
-        <div class="suite-icon">✦</div>
-        <h3>In development</h3>
-        <p>We're building the next tool in the suite. Tell us what problem you'd want it to solve - it may shape what comes next.</p>
-        <div class="go" onclick="event.stopPropagation();openContact()">Suggest a tool →</div>
+      <a class="suite-card ot" href="OpTwin">
+        <div class="suite-icon">🔁</div>
+        <h3>OpTwin<span class="soon-tag" style="color:var(--optwin-d);background:var(--optwin-light)">In development</span></h3>
+        <p>The operational digital twin of a building: tracks it against its meters, diagnoses faults and recommends better operation.</p>
+        <div class="go">Meet OpTwin →</div>
+      </a>
+    </div>
+  </section>
+
+  <section class="wrap tight tool-section">
+    <span class="badge">SOFTWARE FOR ENERGYPLUS</span>
+    <h2 style="margin-top:.9rem;max-width:760px">Building energy simulation, calibration and optimization software</h2>
+    <p class="lead" style="color:var(--ink2);max-width:760px;margin-top:.8rem">PareVia is a building design optimization software that uses EnergyPlus, XGBoost surrogate modelling, and NSGA-III multi-objective optimization to identify high-performance building designs based on energy use, embodied carbon, cost, and other performance objectives. EnergyFront builds the EnergyPlus model it optimizes, and EPCalibration calibrates models to measured data.</p>
+    <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.3rem"><a class="btn btn-line" href="Examples">Download the 4.0 project examples</a><a class="btn btn-line" href="Validation">EnergyFront validation report</a><a class="btn btn-line" href="Pricing">Pricing</a></div>
+  </section>
+
+  <section class="wrap tight tool-section" id="company">
+    <div class="company">
+      <div>
+        <span class="badge">THE COMPANY</span>
+        <h2 style="margin-top:.9rem">Archopt Technologies Inc.</h2>
+        <p>Archopt Technologies Inc. is a Canadian corporation, incorporated in Ontario, that carries on business as ArchOpt Technologies. It develops, licenses and supports EnergyFront, EPCalibration and PareVia, and is developing OpTwin.</p>
+        <p>Our tools grew out of research in building performance simulation and optimization. We keep the engineering visible: every program documents how its results are calculated, and EnergyFront is tested against ASHRAE Standard 140 cases with a public validation report.</p>
+        <div class="values">
+          <div class="value"><h4>Tested, not assumed</h4><p>Published validation, the method behind each metric, and no made-up results.</p></div>
+          <div class="value"><h4>One connected suite</h4><p>Projects move from EnergyFront to PareVia and back, without rebuilding the model.</p></div>
+          <div class="value"><h4>Support from the developers</h4><p>Questions are answered by the people who write the software, within 24 hours.</p></div>
+        </div>
+      </div>
+      <div class="facts">
+        <div><span>Legal name</span><span>Archopt Technologies Inc.</span></div>
+        <div><span>Trading as</span><span>ArchOpt Technologies</span></div>
+        <div><span>Incorporated</span><span>Ontario, Canada</span></div>
+        <div><span>Products</span><span>EnergyFront, EPCalibration, PareVia</span></div>
+        <div><span>In development</span><span>OpTwin</span></div>
+        <div><span>Licensing</span><span>Commercial, student, enterprise</span></div>
+        <div><span>Support</span><span><a href="mailto:support@archoptech.com" style="color:var(--primary-d)">support@archoptech.com</a></span></div>
       </div>
     </div>
   </section>
 
-  <div class="author-strip">
-  
-    </div>
-
   <div class="site-cta">
     <h2>Not sure which tool fits your project?</h2>
-    <p>Tell us what you're working on and we'll point you to the right one - or the right combination.</p>
+    <p>Tell us what you're working on and we'll point you to the right one, or the right combination. Enterprise and multi-seat licences are available.</p>
     <div class="cta-btns">
       <button class="btn btn-white" onclick="openContact()">Ask us →</button>
+      <a class="btn btn-ghost-dark" href="Pricing">See pricing</a>
     </div>
   </div>
 
   <footer>
     <a class="footer-brand" href="./"><span class="wm"><span class="wm-a">Arch</span><span class="wm-b">Opt</span></span> Technologies</a>
-    <span class="footer-copy">© 2026 Archopt Technologies Inc.</span>
+    <span class="footer-copy">© 2026 Archopt Technologies Inc. All rights reserved.</span>
     <div class="footer-legal">
       <button onclick="go('Terms')">Licence Agreement</button>
       <button onclick="go('Privacy')">Privacy Policy</button>
@@ -187,7 +209,7 @@
       <button onclick="go('Licenses')">Third-party licences</button>
       <button onclick="openContact()">Contact</button>
     </div>
-    <p class="footer-tm">EnergyPlus™ is a trademark of the U.S. Department of Energy. EnergyFront, EPCalibration and PareVia are independent products of ArchOpt Technologies and are not affiliated with, sponsored by, or endorsed by the U.S. Department of Energy.</p>
+    <p class="footer-tm">EnergyPlus™ is a trademark of the U.S. Department of Energy. EnergyFront, EPCalibration and PareVia are independent products of Archopt Technologies Inc. (ArchOpt Technologies) and are not affiliated with, sponsored by, or endorsed by the U.S. Department of Energy.</p>
   </footer>
 </div>
 
