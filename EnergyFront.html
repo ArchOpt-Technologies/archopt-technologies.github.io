@@ -245,7 +245,13 @@
 
   <section class="wrap tight tool-section front" style="padding-bottom:3.5rem">
     <span class="badge front"><span class="dot"></span>VALIDATION</span>
-    <h2 style="margin-top:.9rem">Validation and testing report</h2>
+    <h2 style="margin-top:.9rem">Validation and testing reports</h2>
+    <div class="ver next" style="max-width:980px;margin-top:1.4rem">
+      <div class="ver-head"><h3>EnergyFront 4.0: ANSI/ASHRAE Standard 140-2020</h3><span class="ver-tag new">New</span></div>
+      <p>97 cases of Sections 5.2, 5.3 and 5.4 with EnergyPlus 26.2: 87 reproduce the reference model within 0.1 % for loads and energy (0.02 K for temperatures), 10 are close (within 0.5 %) and none departs. Of 202 envelope results with example results in the Standard, 193 lie within the published range; the other 9 lie outside it in the same way for the reference EnergyPlus model.</p>
+      <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.1rem"><a class="btn btn-front" href="examples/EnergyFront_Standard_140_validation.pdf" download>⬇ Report (PDF)</a><a class="btn btn-line" href="examples/validation_140.zip" download>⬇ EnergyFront and IDF files (ZIP)</a></div>
+    </div>
+    <h3 style="margin-top:2rem">EnergyFront 3.5</h3>
     <p class="lead" style="color:var(--ink2);max-width:720px;margin-top:.8rem">EnergyFront V3.5 was tested with 16 building envelope cases of ASHRAE Standard 140-2020 (600 to 650, 900 to 950 and the free-floating cases), HVAC BESTEST, Furnace BESTEST and 47 EnergyPlus 9.4 example files. In all 48 Standard 140 comparisons it reproduced the reference EnergyPlus models within 0.02 % for heating and cooling loads and 0.00 K for free-floating temperatures. The report lists the method, all results, the known limitations and the tests still to be done. It is a technical record, not a certification or approval by ASHRAE or any authority.</p>
     <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.3rem"><a class="btn btn-front" href="Validation">Read the validation report &rarr;</a><a class="btn btn-line" href="EnergyFront-V3.5-Validation-and-Testing-Report.pdf" download>Download PDF</a><a class="btn btn-line" href="EnergyFront-V3.5-Public-Validation-Package.zip" download>Validation package (ZIP)</a></div>
   </section>

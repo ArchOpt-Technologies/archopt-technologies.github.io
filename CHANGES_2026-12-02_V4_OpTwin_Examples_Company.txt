@@ -24,3 +24,8 @@ Added after approval (What's New)
   EnergyFront.html  section "What's new in 4.0" (#whats-new) with images/energyfront-4.0-coupled-model.jpg
   PareVia.html      section "What's new in 4.0" (#whats-new) with images/parevia-4.0-coupled-optimization.jpg
   site.css          styles of the What's New sections
+
+Added (validation and villa example)
+  Examples.html     villa example card, Standard 140 (EnergyFront 4.0) validation block, new ZIP sizes
+  EnergyFront.html  Validation section: EnergyFront 4.0 Standard 140 report above the V3.5 report
+  examples/         EnergyFront_Standard_140_validation.pdf, README.md lists all files
