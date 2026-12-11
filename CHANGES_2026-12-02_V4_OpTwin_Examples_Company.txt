@@ -29,3 +29,18 @@ Added (validation and villa example)
   Examples.html     villa example card, Standard 140 (EnergyFront 4.0) validation block, new ZIP sizes
   EnergyFront.html  Validation section: EnergyFront 4.0 Standard 140 report above the V3.5 report
   examples/         EnergyFront_Standard_140_validation.pdf, README.md lists all files
+
+2026-12-11
+  EnergyFront.html  V4.0 link: energyfront-releases, tag V4.0, EnergyFront.V4.0.Setup.exe
+  PareVia.html      V4.0 link: archopt-releases, tag v4.0, PareVia_v4.0.0_Setup.exe
+  buy_energyfront.html  V4.0 named, V4.0 button (to the EnergyFront downloads), link in DOWNLOAD list
+  buy.html          download links go to PareVia#downloads; badge V3.5 and V4.0
+  OpTwin.html       structured data (SoftwareApplication)
+  robots.txt        new, points to the sitemap
+  sitemap.xml       dates of the changed pages
+
+2026-12-11 (2)
+  EnergyFront.html  hero card: 8 highlights (EnergyPlus 26.2, coupled PV/BIPV/PV glazing with Radiance,
+                    LEED v5 / BREEAM / WELL v2 / Estidama, ASHRAE 140 validation, scripts, automatic variables,
+                    HVAC, comfort); video section uses the YouTube video pIgoGox0roU instead of the MP4 file
+  site.css          styles of the card and of the YouTube frame

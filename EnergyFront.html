@@ -95,7 +95,7 @@
   <!-- ══════════════ ENERGYFRONT ══════════════ -->
   <section class="tool-banner tool-section front" style="border-top:none">
     <div>
-      <span class="wm-chip" style="font-size:1.1rem"><span class="wm"><span class="wm-a">Energy</span><span class="wm-b">Front</span></span><span class="v">v3.5</span></span>
+      <span class="wm-chip" style="font-size:1.1rem"><span class="wm"><span class="wm-a">Energy</span><span class="wm-b">Front</span></span><span class="v">v3.5 · v4.0 on 15 Dec</span></span>
       <h1 style="font-size:clamp(2rem,3.4vw,2.7rem);margin:1.1rem 0 1.15rem;line-height:1.15">From building inputs to a simulation-ready EnergyPlus model.</h1>
       <p class="lead">EnergyFront is desktop software that turns a building description into a complete, simulation-ready EnergyPlus IDF, runs the simulation, and reports energy use, thermal loads, thermal comfort, and overheating hours. No manual IDF editing is required, and the generated model can be calibrated in EPCalibration and optimized in PareVia.</p>
       <div class="tool-btns">
@@ -121,11 +121,16 @@
         <text x="514" y="88" text-anchor="end" font-family="Inter,sans-serif" font-size="9.5" fill="#8a99ab">Illustration: overheating heat map</text>
       </svg>
       </div>
+      <div class="spec-fig-head"><span class="v4-pill">New in 4.0</span> Why teams choose EnergyFront</div>
       <div class="spec-fig-meta">
-        <div class="spec-stat"><div class="spec-stat-label">Simulation engine</div><div class="spec-stat-val">EnergyPlus version 9.4</div></div>
-        <div class="spec-stat"><div class="spec-stat-label">HVAC system types</div><div class="spec-stat-val">7 templates</div></div>
-        <div class="spec-stat"><div class="spec-stat-label">Overheating methods</div><div class="spec-stat-val">4 criteria</div></div>
-        <div class="spec-stat"><div class="spec-stat-label">Results export</div><div class="spec-stat-val">Hourly to yearly</div></div>
+        <div class="spec-stat is-new"><div class="spec-stat-label">Simulation engine</div><div class="spec-stat-val">EnergyPlus 26.2</div><div class="spec-stat-note">V4.0 · V3.5 runs on 9.4</div></div>
+        <div class="spec-stat is-new"><div class="spec-stat-label">One coupled model</div><div class="spec-stat-val">PV, BIPV, PV glazing</div><div class="spec-stat-note">with Radiance daylight, in the same run</div></div>
+        <div class="spec-stat is-new"><div class="spec-stat-label">Green building ratings</div><div class="spec-stat-val">LEED v5 · BREEAM · WELL v2 · Estidama</div><div class="spec-stat-note">calculated from the simulated building</div></div>
+        <div class="spec-stat is-new"><div class="spec-stat-label">Validation</div><div class="spec-stat-val"><a href="#validation" style="color:inherit">ASHRAE 140: 97 cases</a></div><div class="spec-stat-note">87 reproduced, 10 close, none departs</div></div>
+        <div class="spec-stat"><div class="spec-stat-label">Your own scripts</div><div class="spec-stat-val">Results analysis and control</div><div class="spec-stat-note">Python, every time step, every decision logged</div></div>
+        <div class="spec-stat is-new"><div class="spec-stat-label">Variables, defined automatically</div><div class="spec-stat-val">For PareVia, EPCalibration, OpTwin</div><div class="spec-stat-note">no manual tagging of the IDF</div></div>
+        <div class="spec-stat"><div class="spec-stat-label">HVAC system types</div><div class="spec-stat-val">7 templates</div><div class="spec-stat-note">with advanced thermostat control</div></div>
+        <div class="spec-stat"><div class="spec-stat-label">Comfort and results</div><div class="spec-stat-val">4 overheating criteria</div><div class="spec-stat-note">ASHRAE 55, EN 16798-1; hourly to yearly export</div></div>
       </div>
     </div>
   </section>
@@ -150,11 +155,11 @@
         <p>One coupled model: EnergyPlus heat balance, rooftop PV, BIPV, semi-transparent PV windows and Radiance daylight in the same simulation. Also the calculation engine of PareVia 4.0.</p>
         <ul>
           <li><span>Simulation engine</span><span>EnergyPlus 26.2</span></li>
-          <li><span>Installer</span><span>EnergyFront.V4.0.0.Setup.exe</span></li>
+          <li><span>Installer</span><span>EnergyFront.V4.0.Setup.exe</span></li>
           <li><span>Status</span><span><span class="when-soon">Release 15 December 2026</span><span class="when-live">Available now</span></span></li>
         </ul>
         <span class="when-soon"><span class="btn btn-off">Available 15 December</span></span>
-        <span class="when-live"><a href="https://github.com/ArchOpt-Technologies/energyfront-releases/releases/download/v4.0/EnergyFront.V4.0.0.Setup.exe" class="btn btn-front" download>⬇ Download V4.0</a></span>
+        <span class="when-live"><a href="https://github.com/ArchOpt-Technologies/energyfront-releases/releases/download/V4.0/EnergyFront.V4.0.Setup.exe" class="btn btn-front" download>⬇ Download V4.0</a></span>
         <p class="ver-note">V4.0 needs EnergyPlus 26.2 installed. <a href="Examples" style="color:var(--front-d);font-weight:600">Project examples for V4.0</a></p>
       </div>
     </div>
@@ -180,12 +185,13 @@
 
   <section class="wrap tight tool-section front" style="padding-top:4.5rem;padding-bottom:0">
     <span class="badge front">VIDEOS</span>
-    <h2 style="margin-top:.9rem">EnergyFront V3.5 in action</h2>
+    <h2 style="margin-top:.9rem">EnergyFront in action</h2>
     <div class="ef-vids">
       <div>
         <h3>EnergyFront V3.5 <span class="ef-tag">Current</span></h3>
         <p>Advanced simulation, control and AI.</p>
-        <video controls preload="metadata" playsinline poster="EnergyFront_V3_poster.jpg"><source src="ARCHOPT%20tool%20pictures/EnergyFront_V3_Advanced_Simulation_Control_AI.mp4" type="video/mp4"></video>
+        <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/pIgoGox0roU?rel=0" title="EnergyFront video on YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <p style="margin-top:.6rem;font-size:.85rem"><a href="https://www.youtube.com/watch?v=pIgoGox0roU" target="_blank" rel="noopener" style="color:var(--front-d);font-weight:600">Watch on YouTube &rarr;</a></p>
       </div>
     </div>
     <div class="ef-new">
@@ -243,7 +249,7 @@
     <div class="feat"><div class="feat-icon">🌡️</div><h4>Comfort and overheating</h4><p>PMV / PPD and overheating hours by static threshold, ASHRAE 55 adaptive, EN 16798-1 adaptive, and PMV / PPD criteria, shown per zone with heat maps.</p></div>
   </div>
 
-  <section class="wrap tight tool-section front" style="padding-bottom:3.5rem">
+  <section id="validation" class="wrap tight tool-section front" style="padding-bottom:3.5rem">
     <span class="badge front"><span class="dot"></span>VALIDATION</span>
     <h2 style="margin-top:.9rem">Validation and testing reports</h2>
     <div class="ver next" style="max-width:980px;margin-top:1.4rem">
