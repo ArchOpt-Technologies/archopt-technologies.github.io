@@ -44,3 +44,13 @@ Added (validation and villa example)
                     LEED v5 / BREEAM / WELL v2 / Estidama, ASHRAE 140 validation, scripts, automatic variables,
                     HVAC, comfort); video section uses the YouTube video pIgoGox0roU instead of the MP4 file
   site.css          styles of the card and of the YouTube frame
+
+2026-12-11 (3)
+  Pricing.html      rebuilt: all licences of EnergyFront, PareVia (commercial, student), EPCalibration on one page,
+                    "Add to basket" opens each plan in the Gumroad overlay (one cart, one checkout),
+                    Licence Agreement must be ticked first; prices from Gumroad (Dec 2026)
+  buy.html, buy_energyfront.html, buy_epcalibration.html
+                    now redirect to Pricing#parevia / #energyfront / #epcalibration (old links keep working)
+  all pages         buy links go to Pricing (same tab); old intro prices removed
+  V4.0              available now (data-release 2026-12-11); V3.5 shown as previous version
+  sitemap.xml       old buy pages removed
