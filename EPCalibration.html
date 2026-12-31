@@ -37,6 +37,7 @@
 }
 </script>
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="pictures.css">
 </head>
 <body data-page="epcal">
 
@@ -122,6 +123,20 @@
     </div>
   </section>
 
+  <section class="wrap tight tool-section teal why" id="why" data-why="epc">
+    <h2>Why us for calibration?</h2>
+    <p class="lead">Because a model earns trust when it matches the real building, and you should be able to see how it got there. EPCalibration searches for you and shows every trade-off.</p>
+    <div class="why-grid">
+      <div>
+        <div class="wq"><h3><button type="button">What is new?</button></h3><p>Instead of changing one input at a time by hand, an NSGA-II search tests many combinations in parallel EnergyPlus runs. You can replay how the solutions improved from one generation to the next.</p></div>
+        <div class="wq"><h3><button type="button">How flexible is it?</button></h3><p>Use CSV data from any monitoring system or utility bill, with one dataset for each objective. You decide which inputs may change: insulation, infiltration, occupancy, lighting, equipment and more.</p></div>
+        <div class="wq"><h3><button type="button">Which new problems does it solve?</button></h3><p>The gap between the model and the meter, including the part that a yearly total hides. Errors can cancel out over a year, so the software reports both NMBE and CV(RMSE).</p></div>
+      </div>
+      <div class="pic why-pic t-epc"></div>
+    </div>
+    <p class="why-close">Next step: take the calibrated model into <a href="PareVia">PareVia</a> and compare improvements. Still missing something? <a href="Pricing#custom">We can develop a version for you</a>.</p>
+  </section>
+
   <section class="steps tool-section teal">
     <span class="badge teal">WORKFLOW</span>
     <h2 style="margin-top:.9rem">Four steps from measured data to a calibrated model</h2>
@@ -185,5 +200,8 @@
 </div>
 
 <script src="site.js"></script>
+<script src="pictures.js"></script>
+<script src="why.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a1f1d46972bc48f1acab8b883001dccc"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

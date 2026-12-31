@@ -30,6 +30,7 @@
 }
 </script>
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="pictures.css">
 </head>
 <body data-page="energyfront">
 
@@ -135,6 +136,20 @@
     </div>
   </section>
 
+  <section class="wrap tight tool-section front why" id="why" data-why="ef">
+    <h2>Why us for your energy model?</h2>
+    <p class="lead">Because panels, glass, light and heat affect each other, and EnergyFront 4.0 calculates them on the same building in the same run. You describe the building; you do not write the IDF.</p>
+    <div class="why-grid">
+      <div>
+        <div class="wq"><h3><button type="button">What is new?</button></h3><p>Rooftop PV, BIPV, PV windows and Radiance daylight are coupled with the heat balance. One cell-coverage ratio sets the light, the solar heat and the electricity of a PV window, so the three always agree.</p></div>
+        <div class="wq"><h3><button type="button">How flexible is it?</button></h3><p>Each level can have its own plan, use and floor count, with windows placed wall by wall. Python scripts add your own results and your own control logic.</p></div>
+        <div class="wq"><h3><button type="button">Which new problems does it solve?</button></h3><p>Smart control, before anything is installed: pre-cooling, adaptive setpoints, sensor-based rules. The same model also gives Estidama, LEED v5, WELL v2 and BREEAM metrics.</p></div>
+      </div>
+      <div class="pic why-pic "></div>
+    </div>
+    <p class="why-close">See the evidence: <a href="#validation">97 Standard 140 cases</a> and <a href="Examples">project examples</a>. Still missing something? <a href="Pricing#custom">We can develop a version for you</a>.</p>
+  </section>
+
   <section class="wrap tight tool-section front" id="downloads">
     <span class="badge front">DOWNLOADS</span>
     <h2 style="margin-top:.9rem">Choose the version you need</h2>
@@ -188,7 +203,7 @@
     <h2 style="margin-top:.9rem">EnergyFront in action</h2>
     <div class="ef-vids">
       <div>
-        <h3>EnergyFront V3.5 <span class="ef-tag">Current</span></h3>
+        <h3>EnergyFront V3.5 <span class="ef-tag">Previous version</span></h3>
         <p>Advanced simulation, control and AI.</p>
         <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/pIgoGox0roU?rel=0" title="EnergyFront video on YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
         <p style="margin-top:.6rem;font-size:.85rem"><a href="https://www.youtube.com/watch?v=pIgoGox0roU" target="_blank" rel="noopener" style="color:var(--front-d);font-weight:600">Watch on YouTube &rarr;</a></p>
@@ -271,13 +286,13 @@
   <div class="buy-band tool-section front">
     <div class="buy-text">
       <span class="badge front" style="background:rgba(255,255,255,.12);color:#fff">AVAILABLE NOW</span>
-      <div class="buy-title"><span class="wm"><span class="wm-a">Energy</span><span class="wm-b">Front</span></span> V3.5</div>
-      <div class="buy-desc">EnergyFront is designed for companies and for students who need detailed model inputs without writing IDF files by hand. Get EnergyFront V3.5 with a monthly ($50) or annual ($500) license.</div>
-      <div style="display:flex;gap:.6rem;flex-wrap:wrap"><a href="Pricing#energyfront" class="btn btn-white">Buy EnergyFront V3.5 →</a><a href="#downloads" class="btn btn-white" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)">⬇ Downloads (V3.5 and V4.0)</a></div>
+      <div class="buy-title"><span class="wm"><span class="wm-a">Energy</span><span class="wm-b">Front</span></span> 4.0 and 3.5</div>
+      <div class="buy-desc">EnergyFront is designed for companies and for students who need detailed model inputs without writing IDF files by hand. Get EnergyFront 4.0 and V3.5 with one monthly ($50) or annual ($500) license.</div>
+      <div style="display:flex;gap:.6rem;flex-wrap:wrap"><a href="Pricing#energyfront" class="btn btn-white">Buy EnergyFront →</a><a href="#downloads" class="btn btn-white" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)">⬇ Downloads (V3.5 and V4.0)</a></div>
       <p style="font-size:.78rem;opacity:.75;margin-top:.6rem">Windows 10 / 11 installer. By downloading, you agree to the <a href="Terms" style="color:#fff">Licence Agreement</a>, which includes the tested scope and known limitations set out in the <a href="Validation" style="color:#fff">EnergyFront Validation and Testing Report</a> (Section 9.5). You remain responsible for checking all results before relying on them.</p>
       <div class="buy-trust">
         <span class="buy-trust-item">Desktop application</span>
-        <span class="buy-trust-item">EnergyPlus version 9.4</span>
+        <span class="buy-trust-item">EnergyPlus 26.2 (V4.0) or 9.4 (V3.5)</span>
         <span class="buy-trust-item">IDF usable in PareVia</span>
         <span class="buy-trust-item">Excel results export</span>
       </div>
@@ -285,7 +300,7 @@
     <div class="buy-badge">
       <div style="width:56px;height:56px;margin:0 auto .6rem"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="EnergyFront" width="100%" height="100%"><rect width="64" height="64" rx="14" fill="#0B1A33"/><rect x="12" y="12" width="8" height="40" fill="#fff"/><rect x="12" y="12" width="20" height="8" fill="#fff"/><rect x="12" y="28" width="16" height="8" fill="#fff"/><rect x="12" y="44" width="20" height="8" fill="#fff"/><rect x="36" y="12" width="8" height="40" fill="#4F8EF7"/><rect x="36" y="12" width="16" height="8" fill="#4F8EF7"/><rect x="36" y="28" width="12" height="8" fill="#4F8EF7"/></svg></div>
       <div style="color:#fff;font-size:.88rem;font-weight:700">EnergyFront</div>
-      <p>Windows 10 / 11<br>V3.5 from $50/month</p>
+      <p>Windows 10 / 11<br>from $50/month</p>
     </div>
   </div>
 
@@ -305,5 +320,8 @@
 </div>
 
 <script src="site.js"></script>
+<script src="pictures.js"></script>
+<script src="why.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a1f1d46972bc48f1acab8b883001dccc"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

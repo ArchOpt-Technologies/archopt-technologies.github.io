@@ -445,3 +445,44 @@ a.suite-card{text-decoration:none;color:inherit}
 .shop-faq a{color:var(--primary-d);font-weight:600}
 @media(max-width:900px){.plans.three{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.plans,.plans.three{grid-template-columns:1fr}.shop-soon{padding:1.4rem}}
+
+/* Pricing v2 (2026-12-22): suite, teams, academic, services */
+.trial-band{display:flex;justify-content:space-between;align-items:center;gap:1.2rem;flex-wrap:wrap;margin-top:1.6rem;max-width:980px;background:var(--ink-panel);color:#fff;border-radius:16px;padding:1.2rem 1.5rem}
+.trial-band b{display:block;font-size:1.05rem}
+.trial-band span{color:rgba(255,255,255,.75);font-size:.92rem}
+.shop-sub{color:var(--ink2);max-width:760px;line-height:1.6;margin-top:.4rem}
+.suite .plan-btn{background:var(--primary,#4f46e5)}
+.tool-block{margin-top:1.4rem}
+.tool-block .plans-title small a{color:var(--primary-d);font-weight:700}
+.tool-block.front .plan-btn{background:var(--front)}
+.tool-block.amber .plan-btn{background:var(--archopt)}
+.tool-block.teal .plan-btn{background:var(--epcal)}
+#academic .plan-btn{background:var(--epcal)}
+button.plan-btn{width:100%;border:none;cursor:pointer;font:inherit;font-weight:700}
+.vol-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.3rem;max-width:860px}
+.vol-grid div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.3rem;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.vol-grid b{font-family:'Sora',sans-serif;font-size:1.5rem}
+.vol-grid span{color:var(--ink3);font-size:.88rem}
+.vol-grid em{font-style:normal;font-weight:800;color:var(--epcal-d,#0f766e);margin-top:.5rem;font-size:1.1rem}
+.teach-note{margin-top:1.2rem;max-width:860px;background:var(--epcal-light);border-radius:12px;padding:1rem 1.2rem;color:var(--ink2);line-height:1.6}
+.svc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:1.3rem}
+.svc-grid div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.3rem;box-shadow:var(--shadow)}
+.svc-grid h4{margin-bottom:.4rem}
+.svc-grid p{color:var(--ink2);font-size:.92rem;line-height:1.55}
+@media(max-width:900px){.svc-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.vol-grid,.svc-grid{grid-template-columns:1fr}.trial-band{padding:1.1rem}}
+.link-btn{background:none;border:none;padding:0;font:inherit;font-weight:700;color:var(--primary-d);text-decoration:underline;cursor:pointer}
+
+/* Pricing tabs */
+.price-tabs-wrap{padding-top:0!important;padding-bottom:0!important}
+.price-tabs{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;max-width:860px;background:var(--bg2);padding:.45rem;border-radius:18px;position:sticky;top:76px;z-index:20}
+.price-tab{border:none;background:transparent;border-radius:13px;padding:.85rem 1rem;text-align:left;cursor:pointer;font:inherit;color:var(--ink2);display:flex;flex-direction:column;gap:.15rem}
+.price-tab b{font-family:'Sora',sans-serif;font-size:1.05rem;color:var(--ink)}
+.price-tab span{font-size:.84rem}
+.price-tab.active{background:#fff;box-shadow:var(--shadow)}
+.price-tab.active b{color:var(--primary-d)}
+.price-tab:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.price-panel[hidden]{display:none}
+#panel-academic .shop-prod:first-child,#panel-commercial .shop-prod:first-child{border-top:none}
+@media(max-width:560px){.price-tab span{display:none}.price-tabs{top:64px}}
+@media(max-width:900px){.price-tabs{position:static}}

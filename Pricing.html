@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pricing | EnergyFront, PareVia and EPCalibration Licences | ArchOpt Technologies</title>
-<meta name="description" content="Prices and licences for EnergyFront, PareVia and EPCalibration: monthly, annual, 10-year and student plans. Add plans to your basket and pay in one secure checkout.">
+<meta name="description" content="Every plan includes every feature. ArchOpt Suite, single tools, team discounts, student and university licences, training and services, and a free 14-day trial.">
 <meta name="author" content="Archopt Technologies Inc.">
 <meta property="og:title" content="Pricing | ArchOpt Technologies">
-<meta property="og:description" content="Licences for EnergyFront, PareVia and EPCalibration in one place, with one secure checkout.">
+<meta property="og:description" content="Every plan includes every feature: Suite, single tools, teams, students and universities.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ArchOpt Technologies">
 <meta property="og:url" content="https://www.archoptech.com/Pricing">
@@ -20,6 +20,7 @@
 <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="pictures.css">
 </head>
 <body data-page="pricing">
 
@@ -81,15 +82,21 @@
 <div class="page" id="page-pricing">
   <section class="wrap tight shop-head">
     <span class="badge"><span class="dot"></span>PRICING</span>
-    <h1>Licences for every tool, in one place</h1>
-    <p class="lead">Choose a plan, add it to your basket and pay for everything in one secure checkout. All prices are in USD. Each licence activates on one computer, and the licence key is emailed to you, normally within 24 hours.</p>
+    <h1>Every plan includes every feature</h1>
+    <p class="lead">No locked modules and no feature tiers: every licence, student licences included, opens the full program. Choose one tool or the whole workflow, add it to your basket and pay for everything in one secure checkout. All prices are in USD. Each licence activates on one computer, and the licence key is emailed to you, normally within 24 hours.</p>
     <div class="shop-facts">
+      <span>✓ All features in every plan</span>
       <span>✓ Version 4.0 and 3.5 use the same licence key</span>
       <span>✓ Updates and email support included</span>
       <span>✓ Multi-seat and enterprise on request</span>
+      <span>✓ Free 14-day trial</span>
     </div>
     <div class="shop-jump" role="navigation" aria-label="Products">
-      <a href="#energyfront">EnergyFront</a><a href="#parevia">PareVia</a><a href="#epcalibration">EPCalibration</a><a href="#optwin">OpTwin</a><a href="#faq">Questions</a>
+      <a href="#suite">ArchOpt Suite</a><a href="#energyfront">EnergyFront</a><a href="#parevia">PareVia</a><a href="#epcalibration">EPCalibration</a><a href="#academic">Students</a><a href="#custom">Built for you</a><a href="#optwin">OpTwin</a><a href="#faq">Questions</a>
+    </div>
+    <div class="trial-band">
+      <div><b>Try before you buy: 14 days free, every feature.</b><span>Tell us which tool you want to test and we email you a trial key.</span></div>
+      <button type="button" class="btn btn-primary" data-request="14-day free trial" data-text="I would like a 14-day trial key for: (EnergyFront / PareVia / EPCalibration / the ArchOpt Suite). My computer runs Windows 10/11.">Request a free trial key</button>
     </div>
     <div class="eula-box" id="eulaBox">
       <label><input type="checkbox" id="eulaAccept"> <span>I have read and accept the <a href="Terms" target="_blank" rel="noopener">Licence Agreement (EULA)</a>, including the no-refund policy once a licence key has been issued.</span></label>
@@ -97,95 +104,201 @@
     </div>
   </section>
 
-  <section class="wrap tight shop-prod front" id="energyfront">
+  <div class="wrap tight price-tabs-wrap">
+    <div class="price-tabs" role="tablist" aria-label="Licence type">
+      <button type="button" role="tab" id="tab-commercial" aria-controls="panel-commercial" aria-selected="true" class="price-tab active" data-tab="commercial"><b>Commercial</b><span>Companies, consultants and professionals</span></button>
+      <button type="button" role="tab" id="tab-academic" aria-controls="panel-academic" aria-selected="false" class="price-tab" data-tab="academic"><b>Students and universities</b><span>Teaching, learning and research</span></button>
+      <button type="button" role="tab" id="tab-custom" aria-controls="panel-custom" aria-selected="false" class="price-tab" data-tab="custom"><b>Built for you</b><span>Your idea, your codes, your software</span></button>
+    </div>
+  </div>
+
+  <div class="price-panel" id="panel-commercial" role="tabpanel" aria-labelledby="tab-commercial">
+  <section class="wrap tight shop-prod suite" id="suite">
     <div class="shop-prod-head">
+      <div><span class="badge">ARCHOPT SUITE</span><h2>One building, one connected workflow</h2><p>EnergyFront, EPCalibration and PareVia together, with variables passed between them automatically. Bought separately the three annual licences cost $1,550.</p></div>
+    </div>
+    <div class="pic-row"><div class="pic t-suite" id="pic-suite"></div>
+      <div class="plans">
+        <div class="plan best">
+          <div class="plan-top"><h4>Suite</h4><span class="plan-best">Best value</span></div>
+          <div class="plan-price"><b>$1,390</b><span>/ year</span></div>
+          <ul><li>EnergyFront, EPCalibration and PareVia</li><li>$160 less than buying the three separately</li><li>Commercial use, 1 computer, all features</li></ul>
+          <a class="plan-btn" href="#" data-plan="suite" data-name="ArchOpt Suite, commercial, $1,390 / year">Add to basket</a>
+        </div>
+        <div class="plan">
+          <div class="plan-top"><h4>Enterprise</h4></div>
+          <div class="plan-price"><b>Quote</b><span>for your team</span></div>
+          <ul><li>Commercial use on several computers</li><li>Team discounts from 10% to 30%</li><li>Training, support agreement and invoice billing</li></ul>
+          <button type="button" class="plan-btn" data-request="Enterprise / multi-seat" data-text="We would like an Enterprise quote. Number of computers: . Products: . Country: .">Request a quote</button>
+        </div>
+    </div>
+      </div>
+  </section>
+
+  <section class="wrap tight shop-prod" id="tools">
+    <span class="badge">SINGLE TOOLS</span>
+    <h2 style="margin-top:.7rem">One tool, every feature</h2>
+    <h3 class="plans-title">Commercial licence <small>for practitioners, consultancies and companies</small></h3>
+    <div class="tool-block front" id="energyfront">
+      <div class="shop-prod-head">
       <div><span class="badge front">ENERGYFRONT 4.0</span><h2>EnergyFront</h2><p>Builds a simulation-ready EnergyPlus model from building inputs, couples PV, BIPV and daylight with the heat balance, and reports energy, comfort and green building ratings.</p></div>
       <a class="shop-more" href="EnergyFront">About EnergyFront →</a>
     </div>
-    <div class="plans">
+      <div class="pic-row"><div class="pic t-ef" id="pic-ef"></div>
+      <div class="plans">
         <div class="plan">
           <div class="plan-top"><h4>Monthly</h4></div>
           <div class="plan-price"><b>$50</b><span>/ month</span></div>
-          <ul><li>Billed monthly</li><li>EnergyFront 4.0 and 3.5</li><li>1 computer</li></ul>
-          <a class="plan-btn" href="https://archioptimize.gumroad.com/l/qxsmfg" data-buy="EnergyFront Monthly, $50/month">Add to basket</a>
+          <ul><li>Billed monthly</li><li>EnergyFront 4.0 and 3.5</li><li>Commercial project use</li><li>1 computer</li></ul>
+          <a class="plan-btn" href="#" data-plan="ef-month" data-name="Monthly, $50 / month">Add to basket</a>
         </div>
         <div class="plan best">
           <div class="plan-top"><h4>Annual</h4><span class="plan-best">Best value</span></div>
           <div class="plan-price"><b>$500</b><span>/ year</span></div>
-          <ul><li>One payment for 12 months</li><li>$100 less than 12 monthly payments</li><li>EnergyFront 4.0 and 3.5, 1 computer</li></ul>
-          <a class="plan-btn" href="https://archioptimize.gumroad.com/l/kvzaqm" data-buy="EnergyFront Annual, $500/year">Add to basket</a>
+          <ul><li>One payment for 12 months</li><li>$100 less than 12 monthly payments</li><li>Commercial project use</li><li>1 computer</li></ul>
+          <a class="plan-btn" href="#" data-plan="ef-year" data-name="Annual, $500 / year">Add to basket</a>
         </div>
+      </div>
+      </div>
     </div>
-  </section>
-
-  <section class="wrap tight shop-prod amber" id="parevia">
-    <div class="shop-prod-head">
+    <div class="tool-block amber" id="parevia">
+      <div class="shop-prod-head">
       <div><span class="badge amber">PAREVIA 4.0</span><h2>PareVia</h2><p>Multi-objective optimization of building designs with EnergyPlus or the coupled EnergyFront model, an XGBoost surrogate and NSGA-III.</p></div>
       <a class="shop-more" href="PareVia">About PareVia →</a>
     </div>
-    <h3 class="plans-title">Commercial licence <small>for practitioners, consultancies and companies</small></h3>
-    <div class="plans three">
+      <div class="pic-row"><div class="pic t-pv" id="pic-pv"></div>
+      <div class="plans three">
         <div class="plan">
           <div class="plan-top"><h4>Monthly</h4></div>
           <div class="plan-price"><b>$50</b><span>/ month</span></div>
-          <ul><li>Billed monthly</li><li>Commercial project use</li><li>1 computer</li></ul>
-          <a class="plan-btn" href="https://archioptimize.gumroad.com/l/wraast" data-buy="PareVia Commercial Monthly, $50/month">Add to basket</a>
+          <ul><li>Billed monthly</li><li>PareVia 4.0 and 3.5</li><li>Commercial project use</li><li>1 computer</li></ul>
+          <a class="plan-btn" href="#" data-plan="pv-month" data-name="Monthly, $50 / month">Add to basket</a>
         </div>
         <div class="plan best">
           <div class="plan-top"><h4>Annual</h4><span class="plan-best">Best value</span></div>
           <div class="plan-price"><b>$850</b><span>/ year</span></div>
-          <ul><li>One payment for 12 months</li><li>$150 less than 12 monthly payments</li><li>Commercial project use, 1 computer</li></ul>
-          <a class="plan-btn" href="https://archioptimize.gumroad.com/l/xgzjwr" data-buy="PareVia Commercial Annual, $850/year">Add to basket</a>
+          <ul><li>One payment for 12 months</li><li>$150 less than 12 monthly payments</li><li>Commercial project use</li><li>1 computer</li></ul>
+          <a class="plan-btn" href="#" data-plan="pv-year" data-name="Annual, $850 / year">Add to basket</a>
         </div>
         <div class="plan">
           <div class="plan-top"><h4>10 years</h4></div>
           <div class="plan-price"><b>$5,000</b><span>one payment</span></div>
-          <ul><li>Ten years of use and updates</li><li>Commercial project use</li><li>1 computer</li></ul>
-          <a class="plan-btn" href="https://archioptimize.gumroad.com/l/dhkjyu" data-buy="PareVia Commercial 10 years, $5,000">Add to basket</a>
+          <ul><li>Ten years of use and updates</li><li>PareVia 4.0 and later</li><li>Commercial project use</li><li>1 computer</li></ul>
+          <a class="plan-btn" href="#" data-plan="pv-10y" data-name="10 years, $5,000 one payment">Add to basket</a>
         </div>
+      </div>
+      </div>
     </div>
-    <h3 class="plans-title">Student licence <small>academic and research use only, proof of current student status required</small></h3>
-    <div class="plans">
-        <div class="plan">
-          <div class="plan-top"><h4>Monthly</h4></div>
-          <div class="plan-price"><b>$25</b><span>/ month</span></div>
-          <ul><li>Billed monthly</li><li>Academic and research use</li><li>1 computer</li></ul>
-          <a class="plan-btn" href="https://archioptimize.gumroad.com/l/tqkhg" data-buy="PareVia Student Monthly, $20/month">Add to basket</a><a class="plan-link" href="mailto:support@archoptech.com?subject=PareVia%20Student%20License%20-%20proof%20of%20student%20status&body=Hello%2C%0A%0APlease%20find%20attached%20my%20proof%20of%20student%20status.%0A%0AFull%20name%3A%20%0AUniversity%3A%20%0AProgramme%20and%20year%3A%20%0ASupervisor%20name%20and%20email%3A%20%0AGumroad%20order%20email%20or%20receipt%20number%3A%20%0A%0AThank%20you.">Send proof of student status</a>
-        </div>
-        <div class="plan best">
-          <div class="plan-top"><h4>Annual</h4><span class="plan-best">Best value</span></div>
-          <div class="plan-price"><b>$250</b><span>/ year</span></div>
-          <ul><li>One payment for 12 months</li><li>$50 less than 12 monthly payments</li><li>Academic and research use, 1 computer</li></ul>
-          <a class="plan-btn" href="https://archioptimize.gumroad.com/l/ehgqwj" data-buy="PareVia Student Annual, $250/year">Add to basket</a><a class="plan-link" href="mailto:support@archoptech.com?subject=PareVia%20Student%20License%20-%20proof%20of%20student%20status&body=Hello%2C%0A%0APlease%20find%20attached%20my%20proof%20of%20student%20status.%0A%0AFull%20name%3A%20%0AUniversity%3A%20%0AProgramme%20and%20year%3A%20%0ASupervisor%20name%20and%20email%3A%20%0AGumroad%20order%20email%20or%20receipt%20number%3A%20%0A%0AThank%20you.">Send proof of student status</a>
-        </div>
-    </div>
-  </section>
-
-  <section class="wrap tight shop-prod teal" id="epcalibration">
-    <div class="shop-prod-head">
+    <div class="tool-block teal" id="epcalibration">
+      <div class="shop-prod-head">
       <div><span class="badge teal">EPCALIBRATION</span><h2>EPCalibration</h2><p>Calibrates an EnergyPlus model against measured data with NSGA-II and reports the ASHRAE Guideline 14 metrics CV(RMSE) and NMBE.</p></div>
       <a class="shop-more" href="EPCalibration">About EPCalibration →</a>
     </div>
-    <div class="plans">
+      <div class="pic-row"><div class="pic t-epc" id="pic-epc"></div>
+      <div class="plans">
         <div class="plan">
           <div class="plan-top"><h4>Monthly</h4></div>
           <div class="plan-price"><b>$20</b><span>/ month</span></div>
-          <ul><li>Billed monthly</li><li>Commercial project use</li><li>1 computer</li></ul>
-          <a class="plan-btn" href="https://archioptimize.gumroad.com/l/dpsnps" data-buy="EPCalibration Monthly, $20/month">Add to basket</a>
+          <ul><li>Billed monthly</li><li>All features</li><li>Commercial project use</li><li>1 computer</li></ul>
+          <a class="plan-btn" href="#" data-plan="epc-month" data-name="Monthly, $20 / month">Add to basket</a>
         </div>
         <div class="plan best">
           <div class="plan-top"><h4>Annual</h4><span class="plan-best">Best value</span></div>
           <div class="plan-price"><b>$200</b><span>/ year</span></div>
-          <ul><li>One payment for 12 months</li><li>$40 less than 12 monthly payments</li><li>Commercial project use, 1 computer</li></ul>
-          <a class="plan-btn" href="https://archioptimize.gumroad.com/l/saajr" data-buy="EPCalibration Annual, $200/year">Add to basket</a>
+          <ul><li>One payment for 12 months</li><li>$40 less than 12 monthly payments</li><li>Commercial project use</li><li>1 computer</li></ul>
+          <a class="plan-btn" href="#" data-plan="epc-year" data-name="Annual, $200 / year">Add to basket</a>
         </div>
+      </div>
+      </div>
     </div>
   </section>
+
+  <section class="wrap tight shop-prod" id="teams">
+    <span class="badge">TEAMS</span>
+    <h2 style="margin-top:.7rem">The more computers, the lower the price</h2>
+    <p class="shop-sub">Volume discounts apply to every commercial plan, single tools and the Suite.</p>
+    <div class="vol-grid">
+      <div><b>5 to 9</b><span>computers</span><em>10% off</em></div>
+      <div><b>10 to 19</b><span>computers</span><em>20% off</em></div>
+      <div><b>20 or more</b><span>computers</span><em>30% off</em></div>
+    </div>
+    <div class="count" id="count-team"></div>
+  </section>
+
+  <section class="wrap tight shop-prod" id="services">
+    <span class="badge">TRAINING AND SERVICES</span>
+    <h2 style="margin-top:.7rem">From the people who build the software</h2>
+    <div class="svc-grid">
+      <div><h4>Training courses</h4><p>Online or on site, for individuals and teams, from first model to optimization and calibration studies.</p></div>
+      <div><h4>Team onboarding</h4><p>A guided start for your team on your own project and your local codes.</p></div>
+      <div><h4>Model review</h4><p>An expert check of your model and results before you submit them.</p></div>
+      <div><h4>Consulting studies</h4><p>Calibration, design optimization and renewables studies delivered for you.</p></div>
+    </div>
+    <div style="margin-top:1.2rem"><button type="button" class="btn btn-primary" data-request="Training and services" data-text="I am interested in: (training / onboarding / model review / consulting study). Details: .">Ask about training and services</button></div>
+    <p class="own">Need something no tool does yet? <a class="link-btn" href="#custom">Build your own version</a> with us, for your company, your codes and your standards.</p>
+  </section>
+  </div>
+
+  <div class="price-panel" id="panel-academic" role="tabpanel" aria-labelledby="tab-academic" hidden>
+  <section class="wrap tight shop-prod" id="academic">
+    <span class="badge teal">STUDENTS AND UNIVERSITIES</span>
+    <h2 style="margin-top:.7rem">Full features for learning and research</h2>
+    <p class="shop-sub">Student and university licences open every feature of the program. They are for teaching, learning and non-commercial research only; proof of student or staff status is required.</p>
+    <h3 class="plans-title">Students <small>academic and research use only, proof of current student status required</small></h3>
+    <div class="plans">
+        <div class="plan">
+          <div class="plan-top"><h4>One tool</h4></div>
+          <div class="plan-price"><b>$49</b><span>/ year</span></div>
+          <ul><li>EnergyFront, PareVia or EPCalibration</li><li>All features</li><li>Academic and research use</li></ul>
+          <a class="plan-btn" href="#" data-plan="stu-one" data-name="One tool, $49 / year">Add to basket</a><a class="plan-link" href="mailto:support@archoptech.com?subject=Student%20licence%20-%20proof%20of%20student%20status">Send proof of student status</a>
+        </div>
+        <div class="plan best">
+          <div class="plan-top"><h4>Student Suite</h4><span class="plan-best">Best value</span></div>
+          <div class="plan-price"><b>$99</b><span>/ year</span></div>
+          <ul><li>EnergyFront, PareVia and EPCalibration</li><li>All features</li><li>Academic and research use</li></ul>
+          <a class="plan-btn" href="#" data-plan="stu-suite" data-name="Student Suite, $99 / year">Add to basket</a><a class="plan-link" href="mailto:support@archoptech.com?subject=Student%20licence%20-%20proof%20of%20student%20status">Send proof of student status</a>
+        </div>
+    </div>
+    <h3 class="plans-title">Class packs <small>ordered by the instructor or the university; all three tools, all features</small></h3>
+    <div class="plans">
+        <div class="plan">
+          <div class="plan-top"><h4>Class pack</h4></div>
+          <div class="plan-price"><b>$1,999</b><span>/ year</span></div>
+          <ul><li>Up to 25 students</li><li>EnergyFront, PareVia and EPCalibration</li><li>All features, one order</li></ul>
+          <a class="plan-btn" href="#" data-plan="class-25" data-name="Class pack, up to 25 students, $1,999 / year">Add to basket</a>
+        </div>
+        <div class="plan best">
+          <div class="plan-top"><h4>Large class pack</h4><span class="plan-best">Lowest per student</span></div>
+          <div class="plan-price"><b>$2,999</b><span>/ year</span></div>
+          <ul><li>Up to 50 students</li><li>EnergyFront, PareVia and EPCalibration</li><li>All features, one order</li></ul>
+          <a class="plan-btn" href="#" data-plan="class-50" data-name="Large class pack, up to 50 students, $2,999 / year">Add to basket</a>
+        </div>
+    </div>
+    <div class="count" id="count-class"></div>
+    <p class="shop-sub" style="margin-top:1rem">More than 50 students, a whole department or invoice and purchase-order billing? <button type="button" class="link-btn" data-request="University / class licences" data-text="University licence. University: . Number of students: . Courses: . Start date: .">Ask for a university quote</button></p>
+    <div class="teach-note"><b>Instructors:</b> a free licence and a teaching pack (example projects, slides and exercises) come with every class pack.</div>
+    <p class="own">Need something no tool does yet? <a class="link-btn" href="#custom">Build your own version</a> with us, for your Master's or PhD, your course or your lab.</p>
+  </section>
+  </div>
+
+  <div class="price-panel" id="panel-custom" role="tabpanel" aria-labelledby="tab-custom" hidden>
+  <section class="wrap tight shop-prod" id="custom">
+    <h2>You bring the idea. We build the software.</h2>
+    <p class="shop-sub">We develop a version that belongs to your work: a new method for a Master's or PhD, a company's own way of working, or the energy codes and standards of a country. Put it together here and watch it take shape.</p>
+    <div class="mk" id="maker"></div>
+    <ol class="how three">
+      <li><b>Tell us the idea</b>One or two sentences are enough. We reply with our questions.</li>
+      <li><b>Try it early</b>You test a first working version on your own case and tell us what to change.</li>
+      <li><b>Use it</b>You receive the finished software, with instructions and support.</li>
+    </ol>
+    <p class="own"><b>For Master's and PhD students:</b> the research question, the method and the conclusions stay yours; we build the tool that runs them. Tell your supervisor and follow your university's rules on outside help.</p>
+  </section>
+  </div>
 
   <section class="wrap tight shop-prod" id="optwin">
     <div class="shop-soon">
       <div><span class="badge ot">OPTWIN · PLANNED 2027</span><h2>OpTwin</h2><p>The operational digital twin of a building, now in development. Join the early-access list to hear first about pilot projects and launch pricing.</p></div>
-      <div class="shop-soon-btns"><a class="btn btn-ot" href="OpTwin">About OpTwin</a><button class="btn btn-line" onclick="openContact()">Join early access</button></div>
+      <div class="shop-soon-btns"><a class="btn btn-ot" href="OpTwin">About OpTwin</a><button type="button" class="btn btn-line" data-request="OpTwin early access" data-text="Please add me to the OpTwin early-access list. Building type and size: .">Join early access</button></div>
     </div>
   </section>
 
@@ -193,13 +306,18 @@
     <span class="badge">QUESTIONS</span>
     <h2 style="margin:.9rem 0 1.2rem">Before you buy</h2>
     <div class="shop-faq">
+      <details><summary>Do all plans include all features?</summary><p>Yes. There are no locked modules: every licence, including student licences and class packs, opens the full program. Plans differ only in duration, number of computers and use (commercial or academic).</p></details>
+      <details><summary>How does the free trial work?</summary><p>Request a trial key with the form. You receive a key for 14 days with every feature. When the trial ends, buy a licence and enter the new key; your projects stay as they are.</p></details>
       <details><summary>How does the basket work?</summary><p>“Add to basket” opens the plan in our secure checkout (Gumroad) on this page. Add it to the cart there, then continue shopping on this page to add more plans, and pay for all of them at once. You receive a receipt by email straight away.</p></details>
       <details><summary>When do I receive my licence key?</summary><p>By email, normally within 24 hours of payment. Enter it on the activation screen of the program. Each key activates on one computer.</p></details>
       <details><summary>Does my licence work with version 4.0?</summary><p>Yes. The same licence key activates version 4.0 and version 3.5 of the same product. Download either version from the product page.</p></details>
       <details><summary>I am a student. What do I need?</summary><p>Buy a student plan, then send an official confirmation from your university or supervisor that you are currently a student, using the “Send proof of student status” link. The student licence is for academic and research use only.</p></details>
-      <details><summary>Can I move my licence to a new computer?</summary><p>Yes. Email us your licence key and we reset it, so you can activate it on the new computer.</p></details>
+      <details><summary>How do universities order class packs?</summary><p>Add a class pack to the basket and pay online, or ask for a university quote if you need an invoice or purchase order. We send the licence keys and the teaching pack to the instructor.</p></details>
+      <details><summary>How do team discounts work?</summary><p>For 5 or more computers you get 10% to 30% off every commercial plan. Ask for a team quote and we send an invoice for the whole order.</p></details>
       <details><summary>Do you offer multi-seat, enterprise or invoiced purchases?</summary><p>Yes. Use the contact form or email <a href="mailto:support@archoptech.com">support@archoptech.com</a> with the number of seats and the products you need.</p></details>
-      <details><summary>Can I get a refund?</summary><p>The installers are free to download, so you can check that the program runs on your computer before you buy. All sales are final once a licence key has been issued; see the <a href="Refund">Refund Policy</a>.</p></details>
+      <details><summary>Can you develop a version for my thesis, company or country?</summary><p>Yes. Open the <a href="#custom">Built for you</a> tab, describe the idea and send it. You test an early version on your own case, and the finished software comes with support.</p></details>
+      <details><summary>Can I move my licence to a new computer?</summary><p>Yes. Email us your licence key and we reset it, so you can activate it on the new computer.</p></details>
+      <details><summary>Can I get a refund?</summary><p>The installers are free to download, so you can check that the program runs on your computer, and you can try every feature free for 14 days before you buy. All sales are final once a licence key has been issued; see the <a href="Refund">Refund Policy</a>.</p></details>
     </div>
   </section>
   <footer>
@@ -217,9 +335,45 @@
 </div>
 
 <script src="site.js"></script>
+<script src="pictures.js"></script>
 <script>
-/* A plan opens in the Gumroad checkout only after the Licence Agreement is accepted. */
+/* ===== Checkout links: paste each plan's Gumroad link here. =====
+   A plan with a link gets "Add to basket" (Gumroad checkout on this page).
+   A plan left empty ("") gets "Order this plan", which opens the contact form. */
+var GUMROAD = {
+  "suite":     "https://archioptimize.gumroad.com/l/xzylqv", // ArchOpt Suite, commercial, $1,390/year
+  "ef-month":  "https://archioptimize.gumroad.com/l/qxsmfg", // EnergyFront Monthly $50
+  "ef-year":   "https://archioptimize.gumroad.com/l/kvzaqm", // EnergyFront Annual $500
+  "pv-month":  "https://archioptimize.gumroad.com/l/wraast", // PareVia Commercial Monthly $50
+  "pv-year":   "https://archioptimize.gumroad.com/l/xgzjwr", // PareVia Commercial Annual $850
+  "pv-10y":    "https://archioptimize.gumroad.com/l/dhkjyu", // PareVia Commercial 10 years $5,000
+  "epc-month": "https://archioptimize.gumroad.com/l/dpsnps", // EPCalibration Monthly $20
+  "epc-year":  "https://archioptimize.gumroad.com/l/saajr",  // EPCalibration Annual $200
+  "stu-one":   "https://archioptimize.gumroad.com/l/vaqlhz", // Student, one tool, $49/year
+  "stu-suite": "https://archioptimize.gumroad.com/l/wjbcmu", // Student Suite (three tools), $99/year
+  "class-25":  "https://archioptimize.gumroad.com/l/orlfku", // Class pack, up to 25 students, $1,999/year
+  "class-50":  "https://archioptimize.gumroad.com/l/iqnzk"   // Large class pack, up to 50 students, $2,999/year
+};
+document.querySelectorAll("[data-plan]").forEach(function (a) {
+  var url = GUMROAD[a.getAttribute("data-plan")];
+  if (url) { a.href = url; a.setAttribute("data-buy", a.getAttribute("data-name")); }
+  else { a.removeAttribute("href"); a.textContent = "Order this plan"; a.setAttribute("role", "button");
+         a.setAttribute("data-request", "Plan order"); a.setAttribute("data-text", "I would like to order: " + a.getAttribute("data-name") + "."); }
+});
+/* Order and request buttons open the contact form, filled in. */
+function openRequest(topic, text) {
+  var sel = document.getElementById("f-type"), msg = document.getElementById("f-msg");
+  if (sel) {
+    var found = false;
+    for (var i = 0; i < sel.options.length; i++) if (sel.options[i].text === topic) { sel.selectedIndex = i; found = true; }
+    if (!found) { var o = document.createElement("option"); o.text = topic; sel.add(o); sel.value = topic; }
+  }
+  if (msg) msg.value = text || "";
+  openContact();
+}
 document.addEventListener("click", function (e) {
+  var r = e.target.closest ? e.target.closest("[data-request]") : null;
+  if (r) { e.preventDefault(); e.stopImmediatePropagation(); openRequest(r.getAttribute("data-request"), r.getAttribute("data-text")); return; }
   var b = e.target.closest ? e.target.closest("[data-buy]") : null;
   if (!b) return;
   var c = document.getElementById("eulaAccept"), box = document.getElementById("eulaBox");
@@ -232,7 +386,32 @@ document.getElementById("eulaAccept").addEventListener("change", function () {
   if (this.checked) document.getElementById("eulaBox").classList.remove("need");
 });
 </script>
+<script>
+/* Commercial / Students and universities tabs. A link to #academic or to a plan inside a tab opens that tab. */
+(function () {
+  var tabs = document.querySelectorAll(".price-tab");
+  function show(name, push) {
+    tabs.forEach(function (t) {
+      var on = t.getAttribute("data-tab") === name;
+      t.classList.toggle("active", on); t.setAttribute("aria-selected", on ? "true" : "false");
+      document.getElementById("panel-" + t.getAttribute("data-tab")).hidden = !on;
+    });
+    if (push) { try { history.replaceState(null, "", "#" + name); } catch (e) {} }
+  }
+  tabs.forEach(function (t) { t.addEventListener("click", function () { show(t.getAttribute("data-tab"), true); }); });
+  function fromHash() {
+    var id = (location.hash || "").slice(1); if (!id) return;
+    if (id === "commercial" || id === "academic") { show(id, false); }
+    var el = document.getElementById(id); if (!el) return;
+    var panel = el.closest ? el.closest(".price-panel") : null;
+    if (panel) show(panel.id.replace("panel-", ""), false);
+    setTimeout(function () { (id === "commercial" || id === "academic" || id === "custom" ? document.querySelector(".price-tabs") : el).scrollIntoView({block: "start"}); }, 50);
+  }
+  window.addEventListener("hashchange", fromHash); fromHash();
+})();
+</script>
 <!-- Gumroad overlay: opens each plan on this page, with Gumroad's cart and checkout. Load once. -->
 <script src="https://gumroad.com/js/gumroad.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a1f1d46972bc48f1acab8b883001dccc"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
